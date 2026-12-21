@@ -160,19 +160,6 @@ export default function CybersecurityPage() {
               </ul>
             </div>
             <div className="rounded-3xl border border-ink/8 bg-mist p-8">
-              <div className="grid grid-cols-2 gap-6">
-                {[
-                  { k: "24/7", v: "SOC monitoring" },
-                  { k: "<15 min", v: "Threat response SLA" },
-                  { k: "5+", v: "Compliance frameworks" },
-                  { k: "100%", v: "Vetted security talent" },
-                ].map((stat) => (
-                  <div key={stat.v} className="rounded-2xl bg-white p-6 text-center shadow-sm">
-                    <p className="font-display text-3xl font-extrabold text-cobalt">{stat.k}</p>
-                    <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-slate">{stat.v}</p>
-                  </div>
-                ))}
-              </div>
               <a
                 href="/services/"
                 className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-flame"

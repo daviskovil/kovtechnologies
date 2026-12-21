@@ -45,13 +45,11 @@ export default function ContactPage() {
             <div>
               <h2 className="text-2xl font-bold text-cobalt">Get in touch</h2>
               <p className="mt-3 text-slate">
-                Prefer to talk? Reach us directly — we operate across the Americas, EMEA, and APAC.
+                Prefer to talk? Email us and the right person will get back to you.
               </p>
               <ul className="mt-8 space-y-6">
                 {[
-                  { icon: Phone, label: "Call us", value: "+1 (347) 516-8555" },
                   { icon: Mail, label: "Email us", value: "info@kovtechnologies.com", href: "mailto:info@kovtechnologies.com" },
-                  { icon: Clock, label: "Hours", value: "Mon–Fri, 24/5 support for managed clients" },
                 ].map((c) => (
                   <li key={c.label} className="flex items-start gap-4">
                     <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-cobalt-50 text-cobalt">
@@ -69,10 +67,9 @@ export default function ContactPage() {
                 ))}
               </ul>
 
-              <div className="mt-10 grid gap-4 sm:grid-cols-2">
+              <div className="mt-10 grid gap-4">
                 {[
-                  { city: "New York, USA", addr: "Franklin Ave, Garden City, NY 11530" },
-                  { city: "Pune, India", addr: "Deepmala Complex, Kokane Chowk, 411027" },
+                  { city: "Pune, India", addr: "A 19, Deepmala Complex, Kokane Chowk, Pimple Saudagar, Pune 411027" },
                 ].map((o) => (
                   <div key={o.city} className="rounded-2xl border border-ink/8 bg-mist p-5">
                     <div className="flex items-center gap-2 text-cobalt">

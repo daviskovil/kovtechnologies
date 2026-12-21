@@ -99,7 +99,7 @@ const SECTIONS: LegalSection[] = [
     id: "international-transfers",
     heading: "International data transfers",
     body: [
-      "KOV operates from offices in the United States and India, and information you provide may be processed or stored in either location, or by service providers located elsewhere. Where required by applicable law, we take steps to ensure that international transfers of personal information are subject to appropriate safeguards.",
+      "KOV is headquartered in India, and information you provide may be processed or stored in India or by service providers located elsewhere. Where required by applicable law, we take steps to ensure that international transfers of personal information are subject to appropriate safeguards.",
     ],
   },
   {
@@ -127,7 +127,7 @@ const SECTIONS: LegalSection[] = [
     id: "contact",
     heading: "Contact us",
     body: [
-      "If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact us at info@kovtechnologies.com or +1 (347) 516-8555, or write to us at Franklin Ave, Garden City, New York, NY 11530, USA, or A19, Deepmala Complex, Kokane Chowk, Pimple Saudagar, Pune 411027, India.",
+      "If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact us at info@kovtechnologies.com, or write to us at A 19, Deepmala Complex, Kokane Chowk, Pimple Saudagar, Pune 411027, India.",
     ],
   },
 ];
