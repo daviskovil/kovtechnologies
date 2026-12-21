@@ -1,0 +1,183 @@
+{
+  "slug": "hardware-software",
+  "title": "Hardware & Software",
+  "icon": "monitor",
+  "short": "Buy, lease and manage IT products from one source.",
+  "intro": "Laptops, servers, networks, printers and software licences from one supplier, with leasing, repairs and secure disposal when the equipment reaches the end of its life.",
+  "seoTitle": "IT Hardware and Software Supply | KOV Technologies",
+  "metaDescription": "Buy, lease and manage laptops, servers, networking, peripherals and software licences from one source, with refresh and secure disposal.",
+  "defaultSteps": [
+    { "title": "Tell us what you need", "text": "Share quantities, specifications and timing." },
+    { "title": "Get a quote", "text": "We send a clear quote with options." },
+    { "title": "We supply and set up", "text": "Equipment is sourced, configured and delivered." },
+    { "title": "We look after it", "text": "Warranty, renewals and replacements stay with us." }
+  ],
+  "pages": [
+    {
+      "slug": "laptops-desktops",
+      "title": "Laptops & Desktops",
+      "icon": "laptop",
+      "line": "Business laptops and desktops, supplied and set up.",
+      "seoTitle": "Business Laptops and Desktops Supply | KOV Technologies",
+      "metaDescription": "Business laptops and desktops sourced, configured and delivered for teams of any size, with warranty support.",
+      "headline": "Laptops and desktops, ready for day one",
+      "subline": "We source, configure and deliver the right devices for your team.",
+      "problem": "Buying devices in small batches from many places is slow, inconsistent and hard to track. New starters wait for equipment and IT spends days on setup.",
+      "gets": [
+        { "icon": "package", "title": "One source for every device", "text": "Standard models for your teams, ordered in one place." },
+        { "icon": "settings", "title": "Configured before delivery", "text": "Your standard setup applied so devices arrive ready to use." },
+        { "icon": "tag", "title": "Tracked assets", "text": "Serial numbers and asset tags recorded for every device." },
+        { "icon": "shield-check", "title": "Warranty handled", "text": "Warranty claims and replacements go through us." }
+      ],
+      "scope": { "title": "What we can supply", "tags": ["Business laptops", "Desktops", "Workstations", "Monitors", "Docking stations", "Accessories"] },
+      "related": ["/services/hardware-software/leasing", "/services/managed-services/device-as-a-service", "/services/hardware-software/lifecycle-disposal"],
+      "faqs": [
+        { "q": "Can you supply small quantities?", "a": "Yes. We supply a single device or a full fleet." },
+        { "q": "Can devices arrive configured?", "a": "Yes. Tell us your setup requirements and we apply them before delivery." },
+        { "q": "Can we lease instead of buy?", "a": "Yes. See our leasing service for monthly options." }
+      ]
+    },
+    {
+      "slug": "servers-storage",
+      "title": "Servers & Storage",
+      "icon": "server",
+      "line": "Servers and storage sized for your workloads.",
+      "seoTitle": "Servers and Storage Supply | KOV Technologies",
+      "metaDescription": "Servers, storage arrays and backup hardware, sized for your workloads and supplied with warranty support.",
+      "headline": "Servers and storage that fit the job",
+      "subline": "We help you size, source and deliver server and storage hardware without overbuying.",
+      "problem": "Over-specified hardware wastes budget and under-specified hardware slows the business. Lead times and compatibility make it harder still.",
+      "gets": [
+        { "icon": "ruler", "title": "Sized to the workload", "text": "We match capacity and performance to what you actually run." },
+        { "icon": "clock", "title": "Lead times managed", "text": "We track orders so you know when equipment arrives." },
+        { "icon": "plug", "title": "Compatible parts", "text": "Components checked so they work together." },
+        { "icon": "shield-check", "title": "Warranty and support", "text": "Warranty terms and renewals tracked for you." }
+      ],
+      "scope": { "title": "What we can supply", "tags": ["Rack servers", "Tower servers", "Storage arrays", "NAS", "Backup hardware", "Power and UPS", "Racks"] },
+      "related": ["/services/infrastructure/data-centre", "/services/infrastructure/backup-dr", "/services/hardware-software/lifecycle-disposal"],
+      "faqs": [
+        { "q": "Can you help us choose the right size?", "a": "Yes. Share your workloads and growth plans and we will recommend options." },
+        { "q": "Do you install the equipment?", "a": "Installation is available through our infrastructure services." },
+        { "q": "Can you supply refurbished equipment?", "a": "Ask us what you need and we will confirm what we can source." }
+      ]
+    },
+    {
+      "slug": "networking",
+      "title": "Networking & Wi-Fi",
+      "icon": "wifi",
+      "line": "Switches, routers, firewalls and Wi-Fi.",
+      "seoTitle": "Networking and Wi-Fi Equipment | KOV Technologies",
+      "metaDescription": "Switches, routers, firewalls, access points and cabling supplied and configured for reliable office networks.",
+      "headline": "A network your team never has to think about",
+      "subline": "Switches, routers, firewalls and Wi-Fi, supplied and configured to work together.",
+      "problem": "Patchy Wi-Fi and slow connections cost your team time every day, and mixed equipment is hard to support.",
+      "gets": [
+        { "icon": "router", "title": "Matched equipment", "text": "Switches, routers and access points chosen to work together." },
+        { "icon": "settings", "title": "Pre-configured", "text": "Equipment set up before it reaches your site." },
+        { "icon": "shield", "title": "Security built in", "text": "Firewalls and access rules set up from the start." },
+        { "icon": "cable", "title": "Cabling available", "text": "Structured cabling through our infrastructure team." }
+      ],
+      "scope": { "title": "What we can supply", "tags": ["Switches", "Routers", "Firewalls", "Wireless access points", "Cabling", "Racks and patch panels"] },
+      "related": ["/services/infrastructure/network", "/services/infrastructure/office-setup", "/services/security/cloud-endpoint"],
+      "faqs": [
+        { "q": "Can you design the network as well?", "a": "Yes. See Network Design and Implementation under Infrastructure." },
+        { "q": "Can you configure the equipment before delivery?", "a": "Yes. Share your requirements and we prepare it before it ships." },
+        { "q": "Do you supply Wi-Fi for multiple sites?", "a": "Yes. We can standardise equipment across locations." }
+      ]
+    },
+    {
+      "slug": "printers-peripherals-pos",
+      "title": "Printers, Peripherals & POS",
+      "icon": "printer",
+      "line": "Printers, scanners, accessories and point-of-sale hardware.",
+      "seoTitle": "Printers, Peripherals and POS Hardware | KOV Technologies",
+      "metaDescription": "Printers, scanners, peripherals and point-of-sale hardware, supplied with consumables and warranty support.",
+      "headline": "Everything around the computer, handled",
+      "subline": "Printers, scanners, accessories and point-of-sale hardware from the same supplier as your devices.",
+      "problem": "The small items are the ones that get missed: toner, cables, scanners, tills. Buying them separately adds admin and delays.",
+      "gets": [
+        { "icon": "package", "title": "One order", "text": "Peripherals ordered alongside your main equipment." },
+        { "icon": "refresh", "title": "Consumables supplied", "text": "Toner, ink and supplies for the devices we supply." },
+        { "icon": "receipt", "title": "POS hardware", "text": "Terminals, scanners, receipt printers and cash drawers." },
+        { "icon": "shield-check", "title": "Warranty support", "text": "We handle faulty items on your behalf." }
+      ],
+      "scope": { "title": "What we can supply", "tags": ["Printers", "Multifunction devices", "Scanners", "Keyboards and mice", "Headsets and webcams", "POS terminals", "Barcode scanners", "Receipt printers"] },
+      "related": ["/services/hardware-software/laptops-desktops", "/services/hardware-software/leasing", "/services/managed-services/asset-management"],
+      "faqs": [
+        { "q": "Can you supply consumables regularly?", "a": "Yes. Tell us the devices and usage and we will plan supply." },
+        { "q": "Do you supply POS hardware for several shops?", "a": "Yes. We can supply and configure for multiple locations." }
+      ]
+    },
+    {
+      "slug": "software-licensing",
+      "title": "Software Licensing & Subscriptions",
+      "icon": "key",
+      "line": "Licences and subscriptions, with renewals managed.",
+      "seoTitle": "Software Licensing and Subscription Management | KOV Technologies",
+      "metaDescription": "Supply and renewal management for productivity suites, security tools and business software licences and subscriptions.",
+      "headline": "Software licences without the renewal surprises",
+      "subline": "We supply licences and subscriptions and manage renewals so nothing lapses and nothing is paid for twice.",
+      "problem": "Subscriptions renew automatically, seats go unused and nobody has the full picture of what the company pays for.",
+      "gets": [
+        { "icon": "list", "title": "One register", "text": "Every licence and subscription listed with dates and owners." },
+        { "icon": "calendar", "title": "Renewals managed", "text": "We warn you before renewal dates and handle the process." },
+        { "icon": "scissors", "title": "Right-sized seats", "text": "Unused seats identified so you stop paying for them." },
+        { "icon": "package", "title": "One supplier", "text": "Licences ordered and invoiced in one place." }
+      ],
+      "scope": { "title": "What we can supply", "tags": ["Productivity suites", "Email and collaboration", "Security tools", "Backup software", "Operating systems", "Business applications"] },
+      "related": ["/services/managed-services/asset-management", "/services/security/cloud-endpoint", "/services/hardware-software/laptops-desktops"],
+      "faqs": [
+        { "q": "Can you manage licences we already own?", "a": "Yes. We can build a register of what you have and track renewals." },
+        { "q": "Which vendors can you supply?", "a": "Tell us the products you use and we will confirm what we can supply." }
+      ]
+    },
+    {
+      "slug": "leasing",
+      "title": "IT Leasing & Rentals",
+      "icon": "calendar",
+      "line": "Monthly leasing of laptops and equipment.",
+      "seoTitle": "IT Equipment Leasing and Laptop Rental | KOV Technologies",
+      "metaDescription": "Lease or rent laptops and IT equipment by the month for projects, new starters and growing teams.",
+      "headline": "Laptops and equipment by the month",
+      "subline": "Lease or rent what you need for as long as you need it, instead of buying upfront.",
+      "problem": "Buying equipment for a short project or a fast-growing team ties up cash and leaves you with kit you may not need later.",
+      "gets": [
+        { "icon": "wallet", "title": "Predictable monthly cost", "text": "A fixed monthly charge instead of a large purchase." },
+        { "icon": "timer", "title": "Short or long term", "text": "Rent for a project or lease for years." },
+        { "icon": "refresh", "title": "Upgrade when needed", "text": "Swap equipment as your needs change." },
+        { "icon": "undo", "title": "Return at the end", "text": "We collect and securely wipe equipment when the term ends." }
+      ],
+      "scope": { "title": "What we can lease", "tags": ["Laptops", "Desktops", "Monitors", "Servers", "Networking", "Printers"] },
+      "related": ["/services/managed-services/device-as-a-service", "/services/hardware-software/lifecycle-disposal", "/services/hardware-software/laptops-desktops"],
+      "faqs": [
+        { "q": "What is the minimum term?", "a": "We agree the term with you per request." },
+        { "q": "What happens if a device breaks?", "a": "Repairs or replacements are covered as set out in your agreement." },
+        { "q": "Can we buy the equipment at the end?", "a": "Ask us. Options depend on the equipment and term." }
+      ]
+    },
+    {
+      "slug": "lifecycle-disposal",
+      "title": "Repairs, Refresh & Secure Disposal",
+      "icon": "recycle",
+      "line": "Repairs, refresh cycles, and certified data wiping and disposal.",
+      "seoTitle": "IT Repairs, Refresh and Secure Disposal | KOV Technologies",
+      "metaDescription": "Repairs, planned refresh cycles and certified data wiping and disposal for laptops, servers and IT equipment.",
+      "headline": "Look after equipment from first use to final disposal",
+      "subline": "Repairs, refresh planning and certified data wiping so old kit never becomes a data risk.",
+      "problem": "Old devices pile up in cupboards with company data still on them. Faulty kit sits unrepaired and refresh happens only when something fails.",
+      "gets": [
+        { "icon": "wrench", "title": "Repairs", "text": "Faulty devices repaired or replaced under warranty." },
+        { "icon": "refresh", "title": "Planned refresh", "text": "A refresh schedule so devices are replaced before they fail." },
+        { "icon": "eraser", "title": "Certified data wiping", "text": "Data erased with a certificate for your records." },
+        { "icon": "recycle", "title": "Responsible disposal", "text": "Retired equipment disposed of or recycled properly." }
+      ],
+      "scope": { "title": "Equipment covered", "tags": ["Laptops", "Desktops", "Servers", "Storage", "Phones and tablets", "Networking"] },
+      "related": ["/services/hardware-software/leasing", "/services/managed-services/asset-management", "/services/security/compliance"],
+      "faqs": [
+        { "q": "Do you provide proof of data erasure?", "a": "Yes. You receive a certificate for the devices wiped." },
+        { "q": "Can you collect equipment from our offices?", "a": "Tell us the location and we will confirm how collection works." },
+        { "q": "Can you plan a refresh across a whole fleet?", "a": "Yes. We build a schedule based on the age and condition of your devices." }
+      ]
+    }
+  ]
+}

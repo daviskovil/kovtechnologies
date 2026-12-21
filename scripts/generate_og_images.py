@@ -20,84 +20,16 @@ FLAME = (255, 90, 0)
 WHITE = (255, 255, 255)
 COBALT100 = (206, 210, 255)
 
-# (slug, eyebrow, title, tagline)
-SERVICES = [
-    ("cybersecurity", "HORIZONTAL SERVICE", "Cybersecurity Services",
-     "24/7 detection & response, testing, compliance and IAM"),
-    ("managed-services", "HORIZONTAL SERVICE", "Managed IT Services",
-     "Proactive monitoring, helpdesk and support — around the clock"),
-    ("infrastructure", "HORIZONTAL SERVICE", "Infrastructure Services",
-     "Data center, network and cloud operations engineering"),
-    ("advisory", "HORIZONTAL SERVICE", "Advisory & Consulting",
-     "IT strategy, architecture and digital transformation"),
-    ("application-services", "HORIZONTAL SERVICE", "Application Services",
-     "Custom development, QA and application maintenance"),
-    ("talent-orchestration", "HORIZONTAL SERVICE", "Talent Orchestration",
-     "Contract, permanent and offshore delivery talent"),
-    ("procurement", "HORIZONTAL SERVICE", "Procurement & Renewals",
-     "eProcurement, custom catalogs, warranty and renewals"),
-    ("sap", "PLATFORM SERVICE", "SAP Services",
-     "Implementation, migration, integration and staffing"),
-    ("oracle", "PLATFORM SERVICE", "Oracle Services",
-     "Fusion Cloud, NetSuite, EBS and Oracle Database"),
-    ("workday", "PLATFORM SERVICE", "Workday Services",
-     "HCM, Financials, Adaptive Planning and integrations"),
-    ("salesforce", "PLATFORM SERVICE", "Salesforce Services",
-     "Sales, Service, Marketing Cloud and CPQ"),
-    ("microsoft-dynamics", "PLATFORM SERVICE", "Microsoft Dynamics 365",
-     "Finance, Supply Chain, Sales and Business Central"),
-    ("servicenow", "PLATFORM SERVICE", "ServiceNow Services",
-     "ITSM, ITOM, HR Service Delivery and SecOps"),
-    ("shopify-back-office-support", "PLATFORM SERVICE", "Shopify Services",
-     "Store setup, back-office support and optimization"),
-    ("sap-s-4-hana-implementation", "SAP MODULE", "SAP S/4HANA Implementation", "Greenfield, brownfield and selective migration"),
-    ("sap-successfactors-implementation", "SAP MODULE", "SAP SuccessFactors", "Cloud HXM implementation and payroll"),
-    ("sap-ariba", "SAP MODULE", "SAP Ariba", "Sourcing, procurement and supplier collaboration"),
-    ("sap-fiori", "SAP MODULE", "SAP Fiori", "Role-based UX and app development"),
-    ("sap-hybris", "SAP MODULE", "SAP Hybris / Commerce", "B2B and B2C enterprise commerce"),
-    ("sap-crm", "SAP MODULE", "SAP CRM", "Sales, service and marketing"),
-    ("sap-concur", "SAP MODULE", "SAP Concur", "Travel, expense and invoice management"),
-    ("sap-finance-and-controlling", "SAP MODULE", "SAP Finance & Controlling", "FICO configuration, close and reporting"),
-    ("sap-materials-management", "SAP MODULE", "SAP Materials Management", "Procurement, inventory and valuation"),
-    ("sap-supply-chain-management", "SAP MODULE", "SAP Supply Chain", "Planning and execution with IBP"),
-    ("sap-extended-warehouse-management", "SAP MODULE", "SAP EWM", "Extended warehouse management"),
-    ("sap-human-capital-management", "SAP MODULE", "SAP HCM", "Personnel, payroll and time"),
-    ("sap-business-intelligence", "SAP MODULE", "SAP Business Intelligence", "Data warehousing, reporting and analytics"),
-    ("sap-plant-maintenance", "SAP MODULE", "SAP Plant Maintenance", "Preventive and corrective maintenance"),
-    ("sap-sales-and-distribution", "SAP MODULE", "SAP Sales & Distribution", "Order-to-cash, pricing and billing"),
-    ("sap-production-planning", "SAP MODULE", "SAP Production Planning", "MRP, scheduling and manufacturing"),
-    ("sap-treasury-and-risk-management", "SAP MODULE", "SAP Treasury & Risk", "Cash, liquidity and financial risk"),
-    ("sap-security-and-grc", "SAP MODULE", "SAP Security & GRC", "Access control and compliance"),
-    ("sap-permanent-staffing", "SAP STAFFING", "SAP Permanent Staffing", "Certified SAP professionals, permanent"),
-    ("sap-flexi-staffing", "SAP STAFFING", "SAP Flexi Staffing", "Flexible SAP resourcing on demand"),
-    ("sap-contract-staffing", "SAP STAFFING", "SAP Contract Staffing", "Certified SAP contractors, fast"),
-    ("crm-sales-and-marketing-automation", "PLATFORM SERVICE", "CRM & Marketing Automation", "Unify sales and marketing on one platform"),
-    ("erp-and-enterprise-systems", "PLATFORM SERVICE", "ERP & Enterprise Systems", "SAP, Oracle, Dynamics and NetSuite"),
-    ("ai-data", "SOLUTION", "AI & Data", "Generative AI, analytics and data engineering"),
-    ("cloud-infrastructure", "SOLUTION", "Cloud & Infrastructure", "Migration, DevOps, Kubernetes and FinOps"),
-    ("digital-enablement", "SOLUTION", "Digital Enablement", "App modernization, low-code and integration"),
-    ("workplace-modernization", "SOLUTION", "Workplace Modernization", "Microsoft 365, endpoints and collaboration"),
-    ("security-continuity", "SOLUTION", "Security & Continuity", "Zero trust, disaster recovery and compliance"),
-    ("computers", "HARDWARE", "Computers", "Desktops, laptops, workstations and servers"),
-    ("networking", "HARDWARE", "Networking", "Switches, routers, firewalls and Wi-Fi"),
-    ("storage", "HARDWARE", "Storage & Backup", "SSD, NAS, SAN and backup appliances"),
-    ("printers-supplies", "HARDWARE", "Printers & Supplies", "Printers, scanners, toner and ink"),
-    ("monitors-displays", "HARDWARE", "Monitors & Displays", "Monitors, signage and projectors"),
-    ("accessories", "HARDWARE", "Accessories", "Keyboards, docks, webcams and headsets"),
-    ("phones-video", "HARDWARE", "Phones & Video", "VoIP, conferencing and room systems"),
-    ("power-ups", "HARDWARE", "Power & UPS", "UPS, PDUs and surge protection"),
-    ("office-equipment", "HARDWARE", "Office Equipment", "AV, shredders and workplace tech"),
-    ("point-of-sale", "HARDWARE", "Point of Sale & Barcode", "POS terminals, scanners and receipt printers"),
-    ("business-applications", "SOFTWARE", "Business Applications", "ERP, CRM, HCM and finance software"),
-    ("security", "SOFTWARE", "Security Software", "Endpoint, firewall, email and identity"),
-    ("virtualization", "SOFTWARE", "Virtualization", "Hypervisors, VDI and containers"),
-    ("operating-systems", "SOFTWARE", "Operating Systems", "Windows, Linux and server OS"),
-    ("data-databases", "SOFTWARE", "Data & Databases", "Databases, warehousing and analytics"),
-    ("development", "SOFTWARE", "Dev & Web", "IDEs, DevOps and API tools"),
-    ("graphics-design", "SOFTWARE", "Graphics & Design", "Creative, video and CAD software"),
-    ("communication", "SOFTWARE", "Communication & Collaboration", "Email, chat and video"),
-    ("licensing", "SOFTWARE", "Licensing & Subscriptions", "Volume licensing, SaaS and renewals"),
-]
+import json
+
+# Built from src/content/buckets/*.json so every service page gets its own image.
+SERVICES = []
+for f in sorted((ROOT / "src" / "content" / "buckets").glob("*.json")):
+    b = json.loads(f.read_text(encoding="utf8"))
+    SERVICES.append((b["slug"], "SERVICES", b["title"], b["short"]))
+    for pg in b["pages"]:
+        SERVICES.append((f'{b["slug"]}_{pg["slug"]}', b["title"].upper(), pg["title"], pg["line"]))
+SERVICES.append(("partners-incident-response", "FOR SECURITY FIRMS", "Overflow Incident Response", "Forensics and recovery, under your brand"))
 
 
 def load_font(size, weight="regular"):

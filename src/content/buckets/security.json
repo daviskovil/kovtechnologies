@@ -1,0 +1,195 @@
+{
+  "slug": "security",
+  "title": "Security",
+  "icon": "shield",
+  "short": "Secure. Compliant. Resilient.",
+  "intro": "Watch for attacks, respond when they happen, test your defences, and get ready for the audits your customers expect. One security partner from first assessment to recovery.",
+  "seoTitle": "Cybersecurity Services | KOV Technologies",
+  "metaDescription": "Managed SOC and MDR, incident response, ransomware recovery, penetration testing, compliance readiness, cloud and endpoint security, and awareness training.",
+  "groups": [
+    { "title": "Detect, Respond & Test", "pages": ["managed-soc", "incident-response", "breach-recovery", "penetration-testing"] },
+    { "title": "Govern, Protect & Enable", "pages": ["compliance", "cloud-endpoint", "awareness-training"] }
+  ],
+  "model": [
+    { "title": "Assess", "text": "We baseline your current security and find the gaps." },
+    { "title": "Harden", "text": "We fix the gaps that matter most first." },
+    { "title": "Monitor", "text": "We watch for threats and respond when they appear." },
+    { "title": "Evolve", "text": "We test, report and improve as threats and your business change." }
+  ],
+  "defaultSteps": [
+    { "title": "Assess", "text": "We baseline your current security and find the gaps." },
+    { "title": "Harden", "text": "We fix the gaps that matter most first." },
+    { "title": "Monitor", "text": "We watch for threats and respond when they appear." },
+    { "title": "Evolve", "text": "We test, report and improve over time." }
+  ],
+  "pages": [
+    {
+      "slug": "managed-soc",
+      "title": "Managed SOC & MDR",
+      "icon": "radar",
+      "line": "24/7 monitoring, detection and response.",
+      "seoTitle": "Managed SOC and MDR Services | KOV Technologies",
+      "metaDescription": "Managed security operations and managed detection and response: 24/7 monitoring, threat hunting and fast response to attacks.",
+      "headline": "Someone watching your systems, around the clock",
+      "subline": "Managed detection and response: we monitor, investigate and act on threats so you do not have to staff a security team.",
+      "problem": "Attacks do not wait for office hours. Most companies cannot afford a full security team, and alerts from security tools go unread.",
+      "gets": [
+        { "icon": "eye", "title": "Continuous monitoring", "text": "Logs and alerts from your systems watched around the clock." },
+        { "icon": "search", "title": "Threat hunting", "text": "Active searching for signs of attackers that tools miss." },
+        { "icon": "zap", "title": "Response", "text": "Threats contained quickly, with clear steps agreed in advance." },
+        { "icon": "file-text", "title": "Reporting", "text": "Plain-English reports on what we saw and what we did." }
+      ],
+      "scope": { "title": "What we monitor", "tags": ["Endpoints", "Servers", "Cloud accounts", "Email", "Identity and logins", "Network", "Firewalls"] },
+      "related": ["/services/security/incident-response", "/services/security/cloud-endpoint", "/services/managed-services/monitoring-noc"],
+      "faqs": [
+        { "q": "Do we need our own security tools?", "a": "We work with the tools you have and can recommend more where there are gaps." },
+        { "q": "What happens when you find an attack?", "a": "We follow response steps agreed with you in advance, contain the threat and tell you what happened." },
+        { "q": "How is this different from IT monitoring?", "a": "IT monitoring checks that systems are up. Security monitoring looks for signs of attack." },
+        { "q": "What if we are already breached?", "a": "See Incident Response and Digital Forensics." }
+      ]
+    },
+    {
+      "slug": "incident-response",
+      "title": "Incident Response & Digital Forensics",
+      "icon": "siren",
+      "line": "Investigate what happened, contain it, preserve the evidence.",
+      "seoTitle": "Incident Response and Digital Forensics | KOV Technologies",
+      "metaDescription": "Incident response and digital forensics: investigate a security incident, contain it and preserve evidence for insurers and regulators.",
+      "headline": "When something goes wrong, we work out what happened",
+      "subline": "Incident response and digital forensics: investigate, contain and preserve the evidence.",
+      "problem": "In the first hours of an incident, the wrong move destroys evidence and lets the attacker keep going. Most teams have never handled one.",
+      "gets": [
+        { "icon": "siren", "title": "Fast containment", "text": "Stop the spread and cut off the attacker." },
+        { "icon": "microscope", "title": "Forensic investigation", "text": "Establish how they got in, what they touched and when." },
+        { "icon": "archive", "title": "Evidence preserved", "text": "Data collected so it stands up for insurers, legal teams and regulators." },
+        { "icon": "file-text", "title": "A clear report", "text": "What happened, what was affected and what to do next." }
+      ],
+      "scope": { "title": "Typical incidents", "tags": ["Account compromise", "Business email compromise", "Malware", "Data theft", "Insider activity", "Ransomware"] },
+      "related": ["/services/security/breach-recovery", "/services/security/managed-soc", "/partners/incident-response"],
+      "faqs": [
+        { "q": "Can you start straight away?", "a": "Contact us as soon as you suspect an incident. We will tell you what we can do and how soon." },
+        { "q": "Do you keep our information confidential?", "a": "Yes. Work is done under NDA." },
+        { "q": "Do you work with insurers and lawyers?", "a": "We can provide findings in a form they can use." }
+      ]
+    },
+    {
+      "slug": "breach-recovery",
+      "title": "Ransomware & Breach Recovery",
+      "icon": "rotate",
+      "line": "Restore systems, rebuild securely, harden afterwards.",
+      "seoTitle": "Ransomware and Breach Recovery Services | KOV Technologies",
+      "metaDescription": "Recover from ransomware and data breaches: restore systems, rebuild securely and harden your environment against a repeat.",
+      "headline": "Get back to work, and make sure it does not happen again",
+      "subline": "We restore your systems after ransomware or a breach, rebuild them securely and close the way in.",
+      "problem": "After an attack, restoring from backups can reintroduce the attacker. Without fixing how they got in, it happens again.",
+      "gets": [
+        { "icon": "rotate", "title": "Prioritised restore", "text": "The most important systems brought back first." },
+        { "icon": "hammer", "title": "Secure rebuild", "text": "Systems rebuilt clean instead of trusting what was touched." },
+        { "icon": "lock", "title": "Close the door", "text": "Passwords, access and weak points fixed before reconnecting." },
+        { "icon": "shield-check", "title": "Harden afterwards", "text": "Controls added so the same attack fails next time." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Ransomware", "Server rebuilds", "Identity reset", "Backup validation", "Network segmentation", "Post-incident review"] },
+      "related": ["/services/security/incident-response", "/services/infrastructure/backup-dr", "/services/managed-services/managed-backup"],
+      "faqs": [
+        { "q": "Should we pay the ransom?", "a": "That is your decision, with your legal and insurance advisers. We can help you understand the recovery options." },
+        { "q": "How long does recovery take?", "a": "It depends on how many systems are affected and the state of your backups." },
+        { "q": "Can you help prevent a repeat?", "a": "Yes. Hardening and monitoring follow recovery." }
+      ]
+    },
+    {
+      "slug": "penetration-testing",
+      "title": "Penetration Testing & VAPT",
+      "icon": "bug",
+      "line": "Find the weaknesses before an attacker does.",
+      "seoTitle": "Penetration Testing and VAPT Services | KOV Technologies",
+      "metaDescription": "Vulnerability assessment and penetration testing for networks, web and mobile applications, APIs and cloud environments.",
+      "headline": "Find the weak points before an attacker does",
+      "subline": "Vulnerability assessment and penetration testing, with a report your engineers can act on.",
+      "problem": "You cannot fix what you cannot see. New code, new systems and new staff all create openings that routine checks miss.",
+      "gets": [
+        { "icon": "scan", "title": "Vulnerability assessment", "text": "Systematic scanning and checking for known weaknesses." },
+        { "icon": "bug", "title": "Manual testing", "text": "Testers try to break in the way an attacker would." },
+        { "icon": "list-checks", "title": "Prioritised findings", "text": "Issues ranked by risk, with clear fixes." },
+        { "icon": "refresh", "title": "Retest", "text": "We check that fixes worked." }
+      ],
+      "scope": { "title": "What we test", "tags": ["Web applications", "Mobile apps", "APIs", "Internal network", "External network", "Cloud configuration", "Source code review"] },
+      "related": ["/services/security/compliance", "/services/security/cloud-endpoint", "/services/cloud-apps-ai/custom-development"],
+      "faqs": [
+        { "q": "How often should we test?", "a": "At least yearly and after major changes. Some standards require it." },
+        { "q": "Will testing disrupt our systems?", "a": "We agree scope and timing in advance and avoid disruption." },
+        { "q": "Do we get a report for auditors?", "a": "Yes. The report is written for engineers and for audit evidence." }
+      ]
+    },
+    {
+      "slug": "compliance",
+      "title": "Governance, Risk & Compliance",
+      "icon": "clipboard-check",
+      "line": "Get ready for ISO 27001, SOC 2, DPDP and GDPR.",
+      "seoTitle": "Security Compliance Readiness: ISO 27001, SOC 2, DPDP, GDPR | KOV Technologies",
+      "metaDescription": "Help preparing for ISO 27001, SOC 2, India's DPDP Act and GDPR: gap assessment, policies, controls and audit preparation.",
+      "headline": "Get audit-ready without losing months to paperwork",
+      "subline": "We help you prepare for ISO 27001, SOC 2, India's DPDP Act and GDPR.",
+      "problem": "Customers ask for proof of security. Standards are long, the evidence is scattered and the team is busy running the business.",
+      "gets": [
+        { "icon": "search", "title": "Gap assessment", "text": "Compare what you do today with what the standard asks." },
+        { "icon": "file-text", "title": "Policies and procedures", "text": "Practical documents your team will follow." },
+        { "icon": "wrench", "title": "Controls in place", "text": "Technical and process controls implemented and evidenced." },
+        { "icon": "user-check", "title": "Audit preparation", "text": "We prepare you for the auditor, who issues the certificate." }
+      ],
+      "scope": { "title": "Frameworks and laws", "tags": ["ISO 27001", "SOC 2", "DPDP Act (India)", "GDPR", "Risk assessment", "Vendor risk", "vCISO advice"] },
+      "related": ["/services/security/penetration-testing", "/services/security/awareness-training", "/services/hardware-software/lifecycle-disposal"],
+      "faqs": [
+        { "q": "Does KOV certify us?", "a": "No. We help you get ready. Certification is issued by an independent auditor." },
+        { "q": "Does KOV hold these certifications?", "a": "This page describes help we give clients. It does not claim certification for KOV." },
+        { "q": "How long does readiness take?", "a": "It depends on your starting point and the standard. We estimate after a gap assessment." }
+      ]
+    },
+    {
+      "slug": "cloud-endpoint",
+      "title": "Cloud & Endpoint Security",
+      "icon": "cloud",
+      "line": "Protect cloud accounts, laptops, servers and logins.",
+      "seoTitle": "Cloud and Endpoint Security | KOV Technologies",
+      "metaDescription": "Protect cloud accounts, endpoints and identities: configuration hardening, endpoint protection, access control and data protection.",
+      "headline": "Lock down the places attackers actually get in",
+      "subline": "Cloud accounts, laptops, servers and logins, configured and protected to a clear standard.",
+      "problem": "Most breaches start with a weak password, an unpatched laptop or a cloud setting left open. These are fixable, but easy to miss.",
+      "gets": [
+        { "icon": "cloud", "title": "Cloud hardening", "text": "Cloud settings reviewed and corrected against good practice." },
+        { "icon": "laptop", "title": "Endpoint protection", "text": "Laptops and servers protected and kept up to date." },
+        { "icon": "key", "title": "Identity and access", "text": "Single sign-on, multi-factor sign-in and least-privilege access." },
+        { "icon": "database", "title": "Data protection", "text": "Encryption and controls on where sensitive data goes." }
+      ],
+      "scope": { "title": "Covered", "tags": ["AWS", "Azure", "Google Cloud", "Endpoint protection", "Multi-factor sign-in", "Single sign-on", "Privileged access", "Encryption"] },
+      "related": ["/services/security/managed-soc", "/services/cloud-apps-ai/cloud", "/services/managed-services/end-user-support"],
+      "faqs": [
+        { "q": "Do you secure all three major clouds?", "a": "Yes: AWS, Azure and Google Cloud." },
+        { "q": "Can you manage this for us afterwards?", "a": "Yes. Combine it with Managed SOC and Managed Services." },
+        { "q": "Will multi-factor sign-in slow our staff?", "a": "We choose methods that protect without getting in the way." }
+      ]
+    },
+    {
+      "slug": "awareness-training",
+      "title": "Security Awareness Training",
+      "icon": "graduation-cap",
+      "line": "Train your people to spot and report attacks.",
+      "seoTitle": "Security Awareness Training and Phishing Simulation | KOV Technologies",
+      "metaDescription": "Security awareness training and phishing simulations that help staff recognise and report attacks.",
+      "headline": "Turn your people into your first line of defence",
+      "subline": "Short, practical training and realistic phishing tests for your whole team.",
+      "problem": "Attackers target people because it is easier than breaking systems. One convincing email can undo millions spent on tools.",
+      "gets": [
+        { "icon": "mail", "title": "Phishing simulations", "text": "Safe, realistic test emails that show who needs help." },
+        { "icon": "graduation-cap", "title": "Short training", "text": "Brief lessons staff will actually finish." },
+        { "icon": "flag", "title": "Easy reporting", "text": "A simple way for people to report suspicious messages." },
+        { "icon": "bar-chart", "title": "Progress reports", "text": "Track improvement over time, by team." }
+      ],
+      "scope": { "title": "Topics", "tags": ["Phishing", "Passwords and sign-in", "Data handling", "Remote working", "Social engineering", "Reporting incidents"] },
+      "related": ["/services/security/compliance", "/services/security/managed-soc", "/services/security/cloud-endpoint"],
+      "faqs": [
+        { "q": "Will staff feel tricked by the tests?", "a": "We design tests that teach rather than punish and agree the approach with you." },
+        { "q": "Can training count towards compliance?", "a": "Many standards require awareness training. We keep the records." }
+      ]
+    }
+  ]
+}

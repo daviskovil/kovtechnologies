@@ -1,0 +1,137 @@
+{
+  "slug": "infrastructure",
+  "title": "Infrastructure",
+  "icon": "server",
+  "short": "Design, build and move the foundations.",
+  "intro": "Data centres, networks, new offices and the backup systems behind them. We design it, build it and move you in, so the foundations are solid before the business relies on them.",
+  "seoTitle": "IT Infrastructure Services | KOV Technologies",
+  "metaDescription": "Data centre, colocation, network, office IT setup and backup infrastructure services: design, build and migration.",
+  "defaultSteps": [
+    { "title": "Assess", "text": "We review what you have and what you need." },
+    { "title": "Design", "text": "We agree a design and a plan with clear milestones." },
+    { "title": "Build or migrate", "text": "We do the work with minimal disruption." },
+    { "title": "Hand over", "text": "Documentation, testing and support after go-live." }
+  ],
+  "pages": [
+    {
+      "slug": "data-centre",
+      "title": "Data Centre Services",
+      "icon": "server",
+      "line": "Design, build, migration, consolidation and remote hands.",
+      "seoTitle": "Data Centre Services: Design, Migration and Consolidation | KOV Technologies",
+      "metaDescription": "Data centre design, build, migration, consolidation and remote hands support for on-premise and hosted environments.",
+      "headline": "Data centres that are built to last",
+      "subline": "Design, build, move or consolidate, with hands on site when you need them.",
+      "problem": "Data centres grow without a plan. Cooling, power and cabling become a tangle and moving anything feels risky.",
+      "gets": [
+        { "icon": "ruler", "title": "Design and build", "text": "Layouts for power, cooling, racks and cabling." },
+        { "icon": "truck", "title": "Migration", "text": "Planned moves of servers and systems with a rollback plan." },
+        { "icon": "minimize", "title": "Consolidation", "text": "Fewer, better-used servers and sites." },
+        { "icon": "hand", "title": "Remote hands", "text": "Technicians who install, swap and troubleshoot hardware on site." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Rack and stack", "Power and cooling review", "Structured cabling", "Server migration", "Decommissioning", "Documentation"] },
+      "related": ["/services/infrastructure/colocation", "/services/infrastructure/backup-dr", "/services/hardware-software/servers-storage"],
+      "faqs": [
+        { "q": "Can you move us without downtime?", "a": "We plan moves in stages and agree acceptable downtime with you in advance." },
+        { "q": "Do you provide on-site support?", "a": "Remote hands is available. Tell us the location and we will confirm coverage." },
+        { "q": "Can you help us decide whether to keep a data centre?", "a": "Yes. See Colocation Advisory and our Cloud work." }
+      ]
+    },
+    {
+      "slug": "colocation",
+      "title": "Colocation Advisory & Migration",
+      "icon": "building",
+      "line": "Choosing a colocation provider and moving in.",
+      "seoTitle": "Colocation Advisory and Migration | KOV Technologies",
+      "metaDescription": "Independent help choosing a colocation provider and planning and executing the move of your servers into it.",
+      "headline": "Choose the right colocation, then move in cleanly",
+      "subline": "Independent advice on providers and a managed migration into the facility you choose.",
+      "problem": "Colocation providers all sound alike and contracts are long. A poor choice, or a messy move, is expensive to fix.",
+      "gets": [
+        { "icon": "list-checks", "title": "Requirements first", "text": "Power, space, connectivity and compliance needs written down." },
+        { "icon": "scale", "title": "Provider comparison", "text": "Options compared against your requirements and budget." },
+        { "icon": "truck", "title": "Managed move", "text": "Planning, transport and installation of your equipment." },
+        { "icon": "check", "title": "Testing", "text": "Systems checked before and after the move." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Requirements", "Provider shortlist", "Contract review support", "Migration plan", "Installation", "Cutover testing"] },
+      "related": ["/services/infrastructure/data-centre", "/services/infrastructure/network", "/services/cloud-apps-ai/cloud"],
+      "faqs": [
+        { "q": "Do you work for the colocation provider?", "a": "No. We advise you independently." },
+        { "q": "Can you also handle the move?", "a": "Yes. We plan and carry out the migration." },
+        { "q": "When does cloud make more sense than colocation?", "a": "We compare both against your workloads and costs and give you a straight recommendation." }
+      ]
+    },
+    {
+      "slug": "network",
+      "title": "Network Design & Implementation",
+      "icon": "network",
+      "line": "LAN, WAN, SD-WAN, Wi-Fi and structured cabling.",
+      "seoTitle": "Network Design and Implementation: LAN, WAN, SD-WAN, Wi-Fi | KOV Technologies",
+      "metaDescription": "Design and implementation of LAN, WAN, SD-WAN and Wi-Fi networks, including structured cabling, for offices and multiple sites.",
+      "headline": "A network designed for how you work",
+      "subline": "LAN, WAN, SD-WAN, Wi-Fi and cabling, designed, installed and tested.",
+      "problem": "Networks grow one fix at a time. Slow links, dead spots and security gaps follow, and nobody holds a current diagram.",
+      "gets": [
+        { "icon": "ruler", "title": "Designed to a plan", "text": "A documented design that covers capacity, security and growth." },
+        { "icon": "plug", "title": "Installed and configured", "text": "Equipment and cabling installed and set up." },
+        { "icon": "map", "title": "Multi-site connectivity", "text": "WAN and SD-WAN links between your locations." },
+        { "icon": "file-text", "title": "Documentation", "text": "Diagrams and settings handed over so you own the knowledge." }
+      ],
+      "scope": { "title": "Covered", "tags": ["LAN", "WAN", "SD-WAN", "Wi-Fi surveys and design", "Structured cabling", "Firewalls", "VPN"] },
+      "related": ["/services/hardware-software/networking", "/services/infrastructure/office-setup", "/services/managed-services/monitoring-noc"],
+      "faqs": [
+        { "q": "Can you fix a network we did not build?", "a": "Yes. We start with an assessment of what is there." },
+        { "q": "Do you do Wi-Fi surveys?", "a": "Yes. We plan coverage and capacity for your floor plan." },
+        { "q": "Can you also run it afterwards?", "a": "Yes. See Infrastructure Monitoring and NOC." }
+      ]
+    },
+    {
+      "slug": "office-setup",
+      "title": "Office & Site IT Setup",
+      "icon": "building",
+      "line": "Complete IT for new offices and capability centres.",
+      "seoTitle": "Office IT Setup for New Offices and Capability Centres | KOV Technologies",
+      "metaDescription": "Complete IT setup for new offices and capability centres, from cabling and networking to day-one devices and support.",
+      "headline": "A new office, ready on day one",
+      "subline": "From cabling to laptops on desks, we set up the IT for new offices and capability centres.",
+      "problem": "Opening an office means dozens of IT tasks, each with a different supplier. One late delivery delays the whole opening.",
+      "gets": [
+        { "icon": "clipboard", "title": "One plan", "text": "A single project plan covering every IT task." },
+        { "icon": "cable", "title": "Cabling and network", "text": "Structured cabling, switches and Wi-Fi installed." },
+        { "icon": "laptop", "title": "Devices ready", "text": "Laptops, monitors and peripherals set up for each person." },
+        { "icon": "headset", "title": "Support from day one", "text": "A support route in place before the first person arrives." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Cabling", "Network and Wi-Fi", "Server or cloud setup", "Devices", "Printers", "Meeting rooms", "Security", "Support"] },
+      "related": ["/services/infrastructure/network", "/services/managed-services/device-as-a-service", "/services/managed-services/service-desk"],
+      "faqs": [
+        { "q": "Can you set up several offices?", "a": "Yes. We can repeat a standard setup across sites." },
+        { "q": "Do you handle suppliers?", "a": "We manage the suppliers for IT items so you have one point of contact." },
+        { "q": "Can you support the office afterwards?", "a": "Yes. See our Managed Services." }
+      ]
+    },
+    {
+      "slug": "backup-dr",
+      "title": "Backup & Disaster Recovery Infrastructure",
+      "icon": "database-backup",
+      "line": "Backup and recovery systems that actually restore.",
+      "seoTitle": "Backup and Disaster Recovery Infrastructure | KOV Technologies",
+      "metaDescription": "Design and build of backup and disaster recovery infrastructure, with tested restores and clear recovery objectives.",
+      "headline": "Backups that restore when it matters",
+      "subline": "We design and build backup and recovery systems, then prove they work.",
+      "problem": "Many companies back up but have never restored. When systems fail, they find out the backup is incomplete, old or unreadable.",
+      "gets": [
+        { "icon": "target", "title": "Recovery objectives", "text": "How much data you can lose and how long you can be down, agreed up front." },
+        { "icon": "database", "title": "Built to match", "text": "Backup and replication designed against those objectives." },
+        { "icon": "check", "title": "Tested restores", "text": "Restores tested and documented, not assumed." },
+        { "icon": "file-text", "title": "A recovery runbook", "text": "Clear steps so anyone can follow them under pressure." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Backup design", "Backup appliances", "Replication", "Offsite and cloud copies", "Recovery testing", "Runbooks"] },
+      "related": ["/services/managed-services/managed-backup", "/services/security/breach-recovery", "/services/hardware-software/servers-storage"],
+      "faqs": [
+        { "q": "How often should restores be tested?", "a": "We agree a testing schedule with you, based on how critical each system is." },
+        { "q": "Can you back up cloud systems?", "a": "Yes. We design for on-premise, cloud and hybrid." },
+        { "q": "Can you run it for us?", "a": "Yes. See Managed Backup." }
+      ]
+    }
+  ]
+}

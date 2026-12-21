@@ -4,6 +4,7 @@ import { Container } from "@/components/ui/container";
 import { CtaBand } from "@/components/cta-band";
 import { POSTS_BY_DATE } from "@/content/blog";
 import { cn } from "@/lib/utils";
+import { categoryFor } from "@/content/site";
 import { ArrowRight, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -49,10 +50,10 @@ export default function BlogPage() {
                   <span
                     className={cn(
                       "rounded-full px-3 py-1 font-semibold",
-                      p.category === "Technology" ? "bg-cobalt-50 text-cobalt" : "bg-flame-50 text-flame",
+                      categoryFor(p).slug === "people" ? "bg-flame-50 text-flame" : "bg-cobalt-50 text-cobalt",
                     )}
                   >
-                    {p.category}
+                    {categoryFor(p).title}
                   </span>
                   <span className="text-slate">{fmtDate(p.date)}</span>
                 </div>

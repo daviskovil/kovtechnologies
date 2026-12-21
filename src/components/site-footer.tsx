@@ -1,33 +1,31 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { MapPin, Mail, Linkedin } from "lucide-react";
 import { Container } from "@/components/ui/container";
+import { BUCKETS } from "@/content/site";
 
 const COLS = [
   {
-    heading: "Company",
-    links: [
-      { label: "Our Story", href: "/about/" },
-      { label: "The Team", href: "/about/#team" },
-      { label: "Careers", href: "/careers/" },
-      { label: "Case Studies", href: "/case-studies/" },
-    ],
+    heading: "Services",
+    links: BUCKETS.map((b) => ({ label: b.title, href: `/services/${b.slug}/` })),
   },
   {
-    heading: "Explore",
+    heading: "Company",
     links: [
-      { label: "Hardware", href: "/hardware/" },
-      { label: "Software", href: "/software/" },
-      { label: "Solutions", href: "/solutions/" },
-      { label: "Services", href: "/services/" },
+      { label: "About", href: "/about/" },
+      { label: "Case Studies", href: "/case-studies/" },
+      { label: "Insights", href: "/blog/" },
+      { label: "Partners", href: "/partners/incident-response/" },
+      { label: "Contact", href: "/contact/" },
     ],
   },
   {
     heading: "Links",
     links: [
-      { label: "Testimonials", href: "/testimonials/" },
       { label: "FAQs", href: "/faq/" },
-      { label: "Blog", href: "/blog/" },
       { label: "Privacy Policy", href: "/privacy-policy/" },
       { label: "Terms & Conditions", href: "/terms/" },
     ],
@@ -35,10 +33,18 @@ const COLS = [
 ];
 
 export function SiteFooter() {
+  const pathname = usePathname();
+  if (pathname.startsWith("/partners/incident-response")) {
+    return (
+      <footer className="border-t border-ink/5 bg-mist py-8 text-center text-sm text-slate">
+        <p>© {new Date().getFullYear()} KOV Technologies, a brand of KOV Enterprises LLP. <Link href="/privacy-policy/" className="underline">Privacy</Link></p>
+      </footer>
+    );
+  }
   return (
     <footer className="border-t border-ink/5 bg-mist">
       <Container className="py-16">
-        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
+        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1.3fr]">
           <div>
             <div className="flex items-center gap-3">
               <Image src="/logo-mark.png" alt="KOV Technologies" width={40} height={40} />
@@ -50,8 +56,7 @@ export function SiteFooter() {
               </span>
             </div>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-slate">
-              Your single partner for IT hardware, software, and services — from procurement to
-              implementation, managed services, and offshore delivery.
+              Everything IT. One accountable partner. Hardware, software, security and the people to run it, for clients worldwide.
             </p>
             <a
               href="https://www.linkedin.com/"
@@ -97,7 +102,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-ink/10 pt-8 text-sm text-slate sm:flex-row">
-          <p>© {new Date().getFullYear()} KOV Technologies. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} KOV Technologies, a brand of KOV Enterprises LLP. All rights reserved.</p>
           <p>An India-based team serving clients worldwide.</p>
         </div>
       </Container>

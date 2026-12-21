@@ -8,13 +8,13 @@ import { Globe2, HeartHandshake, Gauge, ShieldCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "About KOV Technologies",
   description:
-    "KOV Technologies is your single partner for IT hardware, software, and services — delivered by an India-based team serving clients worldwide.",
+    "KOV Technologies is a brand of KOV Enterprises LLP: one accountable partner for IT people, products and services, serving clients worldwide.",
 };
 
 const VALUES = [
   { icon: HeartHandshake, title: "Partnership first", desc: "We act as an extension of your team, not a transactional vendor — accountable to your outcomes." },
-  { icon: Gauge, title: "Delivery that scales", desc: "Flexible engagement models, from project-based work to long-term managed services." },
-  { icon: Globe2, title: "Global reach, local touch", desc: "On-ground presence with an offshore delivery model for speed, cost, and coverage." },
+  { icon: Gauge, title: "Delivery that flexes", desc: "Flexible engagement models, from project-based work to long-term managed services." },
+  { icon: Globe2, title: "Global delivery", desc: "An India-based team that works to your schedule and your tools." },
   { icon: ShieldCheck, title: "Secure by default", desc: "Security and compliance are built into everything we deliver, not bolted on later." },
 ];
 
@@ -54,14 +54,10 @@ export default function AboutPage() {
                 align="left"
               />
               <p className="mt-6 leading-relaxed text-slate">
-                Our team delivers IT projects for clients around the world from India. We started KOV to give growing enterprises and SMBs a
-                single, trusted partner — one that can source a laptop fleet, stand up a cloud
-                platform, secure the whole environment, and staff the experts to run it.
+                We started KOV to give growing businesses a single, accountable partner: one that can supply a laptop fleet, build the infrastructure, secure it, and provide the people to run it.
               </p>
               <p className="mt-4 leading-relaxed text-slate">
-                Today we combine local vendor relationships with an India-based delivery center to
-                offer reliable service, transparent pricing, and long-term support for every
-                customer — whether you need a single device or an end-to-end transformation.
+                KOV Technologies is a brand of KOV Enterprises LLP, an Indian company, and we serve clients worldwide. Whether you need a single device or a multi-year programme, you deal with one team.
               </p>
             </div>
           </div>

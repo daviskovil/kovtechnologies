@@ -127,7 +127,7 @@ const SECTIONS: LegalSection[] = [
     id: "contact",
     heading: "Contact us",
     body: [
-      "If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact us at info@kovtechnologies.com, or write to us at A 19, Deepmala Complex, Kokane Chowk, Pimple Saudagar, Pune 411027, India.",
+      "If you have questions about this Privacy Policy or wish to exercise your privacy rights, please contact us at info@kovtechnologies.com, or use the postal address on our Contact page.",
     ],
   },
 ];

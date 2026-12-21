@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/container";
 import { CtaBand } from "@/components/cta-band";
 import { POSTS, POSTS_BY_DATE, getPost } from "@/content/blog";
 import { cn } from "@/lib/utils";
+import { categoryFor } from "@/content/site";
 import { ArrowLeft, ArrowRight, Clock } from "lucide-react";
 
 // Only the known legacy post slugs render here; anything else 404s.
@@ -50,17 +51,17 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             <span className="mx-2 text-ink/30">/</span>
             <Link href="/blog/" className="hover:text-cobalt">Blog</Link>
             <span className="mx-2 text-ink/30">/</span>
-            <span className="text-cobalt">{post.category}</span>
+            <span className="text-cobalt">{categoryFor(post).title}</span>
           </nav>
           <div className="max-w-3xl">
             <div className="flex items-center gap-3 text-xs">
               <span
                 className={cn(
                   "rounded-full px-3 py-1 font-semibold",
-                  post.category === "Technology" ? "bg-cobalt-50 text-cobalt" : "bg-flame-50 text-flame",
+                  categoryFor(post).slug === "people" ? "bg-flame-50 text-flame" : "bg-cobalt-50 text-cobalt",
                 )}
               >
-                {post.category}
+                {categoryFor(post).title}
               </span>
               <span className="text-slate">{fmtDate(post.date)}</span>
               <span className="inline-flex items-center gap-1.5 text-slate">

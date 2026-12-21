@@ -1,0 +1,185 @@
+{
+  "slug": "cloud-apps-ai",
+  "title": "Cloud, Apps & AI",
+  "icon": "cloud",
+  "short": "Modernise systems and put data and AI to work.",
+  "intro": "Move to the cloud, run your enterprise applications, connect your systems, build custom software, and use your data and AI where it earns its keep. IT strategy and advice sit here too.",
+  "seoTitle": "Cloud, Enterprise Applications, Integration, Data and AI | KOV Technologies",
+  "metaDescription": "Cloud migration, enterprise applications (SAP, Oracle, Workday, ServiceNow, Salesforce), integration, custom development, data and analytics, and AI.",
+  "advisory": { "title": "IT strategy and advice", "text": "Not sure where to start? We give independent advice on cloud, applications and data before you commit to a project: what to build, what to buy and in what order." },
+  "defaultSteps": [
+    { "title": "Understand the goal", "text": "We start with what the business needs, not the technology." },
+    { "title": "Plan", "text": "A practical plan with scope, order of work and cost." },
+    { "title": "Build or migrate", "text": "Delivered in stages so you see progress early." },
+    { "title": "Support", "text": "Hand-over, training and ongoing support." }
+  ],
+  "pages": [
+    {
+      "slug": "cloud",
+      "title": "Cloud Migration & Managed Cloud",
+      "icon": "cloud",
+      "line": "AWS, Azure and Google Cloud: move, run and control costs.",
+      "seoTitle": "Cloud Migration and Managed Cloud: AWS, Azure, Google Cloud | KOV Technologies",
+      "metaDescription": "Plan and run cloud migrations to AWS, Azure and Google Cloud, with managed operations, security and cost control.",
+      "headline": "Move to the cloud without losing control of the bill",
+      "subline": "Migration and day-to-day running on AWS, Azure and Google Cloud, with security and cost built in.",
+      "problem": "Cloud projects stall on planning and then overrun on cost. Once in, nobody owns security, backups or the monthly bill.",
+      "gets": [
+        { "icon": "map", "title": "A migration plan", "text": "What moves, in what order, and what is retired." },
+        { "icon": "truck", "title": "Careful migration", "text": "Workloads moved in stages with testing and rollback." },
+        { "icon": "settings", "title": "Managed operations", "text": "We run, patch, monitor and back up your cloud." },
+        { "icon": "wallet", "title": "Cost control", "text": "Usage reviewed so you stop paying for what you do not use." }
+      ],
+      "scope": { "title": "Platforms and services", "tags": ["AWS", "Azure", "Google Cloud", "Virtual machines", "Containers", "Databases", "Cloud security", "Infrastructure as code"] },
+      "related": ["/services/security/cloud-endpoint", "/services/infrastructure/backup-dr", "/services/cloud-apps-ai/data-analytics"],
+      "faqs": [
+        { "q": "Which cloud should we use?", "a": "It depends on your applications and skills. We give independent advice on AWS, Azure and Google Cloud." },
+        { "q": "Can you run the cloud for us after migration?", "a": "Yes. Managed cloud covers monitoring, patching, backup and cost review." },
+        { "q": "Do we have to move everything?", "a": "No. Many companies keep some systems on-premise. We plan what makes sense." }
+      ]
+    },
+    {
+      "slug": "enterprise-apps",
+      "title": "Enterprise Applications",
+      "icon": "boxes",
+      "line": "SAP, Oracle, Workday, ServiceNow and Salesforce.",
+      "seoTitle": "Enterprise Applications: SAP, Oracle, Workday, ServiceNow, Salesforce | KOV Technologies",
+      "metaDescription": "Implementation, support and extension of SAP, Oracle, Workday, ServiceNow and Salesforce, backed by a long-running SAP team.",
+      "headline": "Enterprise applications, implemented and kept running",
+      "subline": "SAP, Oracle, Workday, ServiceNow and Salesforce: implementation, support and development.",
+      "problem": "Enterprise platforms are big, and the people who know them are scarce. Projects run late and support falls on whoever remembers how it was set up.",
+      "gets": [
+        { "icon": "hammer", "title": "Implementation", "text": "Configuration and rollout matched to how you work." },
+        { "icon": "code", "title": "Development", "text": "Custom reports, interfaces and extensions, including SAP ABAP and Fiori." },
+        { "icon": "life-buoy", "title": "Ongoing support", "text": "Day-to-day support and enhancements after go-live." },
+        { "icon": "users", "title": "People when you need them", "text": "Add specialists to your own team through our staffing service." }
+      ],
+      "scope": { "title": "Platforms", "tags": ["SAP", "Oracle", "Workday", "ServiceNow", "Salesforce"] },
+      "proof": "sap",
+      "modules": {
+        "id": "sap",
+        "title": "SAP",
+        "intro": "SAP is the platform we know best. Our SAP team covers these areas.",
+        "items": [
+          { "title": "SAP S/4HANA", "text": "Implementation and migration." },
+          { "title": "SAP ABAP", "text": "Custom development, reports and enhancements." },
+          { "title": "SAP Fiori", "text": "Modern user experience and apps." },
+          { "title": "Finance and Controlling", "text": "FICO configuration and support." },
+          { "title": "Materials Management", "text": "Procurement and inventory." },
+          { "title": "Sales and Distribution", "text": "Order-to-cash." },
+          { "title": "Production Planning", "text": "Planning and manufacturing." },
+          { "title": "Plant Maintenance", "text": "Maintenance and assets." },
+          { "title": "Supply Chain and Warehouse", "text": "Supply chain planning and extended warehouse management." },
+          { "title": "Human Capital Management", "text": "HR and payroll, including SuccessFactors." },
+          { "title": "Ariba and Concur", "text": "Procurement and expenses." },
+          { "title": "Business Intelligence", "text": "Reporting and analytics." },
+          { "title": "CRM and Commerce", "text": "Customer management and SAP Commerce (Hybris)." },
+          { "title": "Treasury, Security and GRC", "text": "Treasury and risk management, access control and compliance." }
+        ]
+      },
+      "related": ["/services/people/staff-augmentation", "/services/cloud-apps-ai/integration", "/services/cloud-apps-ai/data-analytics"],
+      "faqs": [
+        { "q": "Do you only do SAP?", "a": "SAP is our deepest area. We also work on Oracle, Workday, ServiceNow and Salesforce." },
+        { "q": "Can you supply SAP people to our team?", "a": "Yes. See Staff Augmentation and Dedicated Teams." },
+        { "q": "Can you help with an S/4HANA migration?", "a": "Yes. We plan and deliver migrations, including custom code clean-up." },
+        { "q": "I used to find an individual SAP module page here. Where did it go?", "a": "Module pages are now combined in the SAP section on this page." }
+      ]
+    },
+    {
+      "slug": "integration",
+      "title": "Integration & APIs",
+      "icon": "webhook",
+      "line": "MuleSoft, Salesforce integrations and API development.",
+      "seoTitle": "Integration and API Development: MuleSoft, Salesforce | KOV Technologies",
+      "metaDescription": "Connect your systems with MuleSoft, Salesforce integrations and custom API development, so data flows without manual re-entry.",
+      "headline": "Make your systems talk to each other",
+      "subline": "Integration and API development so data moves between systems without anyone retyping it.",
+      "problem": "Teams copy data between systems by hand. Errors creep in, reports disagree and every new tool adds another gap.",
+      "gets": [
+        { "icon": "webhook", "title": "Connected systems", "text": "Reliable links between your applications." },
+        { "icon": "code", "title": "APIs built to last", "text": "Well-designed, documented, secure APIs." },
+        { "icon": "refresh", "title": "Less re-keying", "text": "Manual copying and spreadsheets removed from key processes." },
+        { "icon": "eye", "title": "Monitored", "text": "Failed messages caught and fixed." }
+      ],
+      "scope": { "title": "Platforms and approaches", "tags": ["MuleSoft", "Salesforce", "SAP", "REST APIs", "Event-driven", "File and batch", "Webhooks"] },
+      "related": ["/services/cloud-apps-ai/enterprise-apps", "/services/cloud-apps-ai/custom-development", "/services/cloud-apps-ai/data-analytics"],
+      "faqs": [
+        { "q": "Do you work with MuleSoft?", "a": "Yes. MuleSoft developers are among the skills we supply and deliver." },
+        { "q": "Can you connect old systems?", "a": "Usually. We assess what the system offers and design around it." },
+        { "q": "Who looks after integrations afterwards?", "a": "We can, through managed support." }
+      ]
+    },
+    {
+      "slug": "custom-development",
+      "title": "Custom Software & Web Development",
+      "icon": "code",
+      "line": "Web apps, portals and e-commerce, including Shopify.",
+      "seoTitle": "Custom Software and Web Development | KOV Technologies",
+      "metaDescription": "Custom web applications, customer and partner portals, and e-commerce stores, including Shopify, built and supported.",
+      "headline": "Software built for how your business works",
+      "subline": "Web apps, portals and online stores, designed, built, tested and supported.",
+      "problem": "Off-the-shelf tools do most of the job, but the last 20 percent is manual. Spreadsheets and email hold together processes that should be systems.",
+      "gets": [
+        { "icon": "layout", "title": "Designed with you", "text": "We work out the process before we write code." },
+        { "icon": "code", "title": "Built and tested", "text": "Delivered in stages with testing at each step." },
+        { "icon": "shopping-cart", "title": "E-commerce", "text": "Online stores, including Shopify builds and back-office support." },
+        { "icon": "life-buoy", "title": "Supported", "text": "Fixes and improvements after launch." }
+      ],
+      "scope": { "title": "What we build", "tags": ["Web applications", "Customer portals", "Internal tools", "E-commerce", "Shopify", "Mobile-friendly sites", "Integrations"] },
+      "related": ["/services/cloud-apps-ai/integration", "/services/security/penetration-testing", "/services/people/dedicated-teams"],
+      "faqs": [
+        { "q": "Do you build on Shopify?", "a": "Yes. We build and support Shopify stores, including back-office tasks." },
+        { "q": "Do we own the code?", "a": "Ownership is set out in the agreement before work begins." },
+        { "q": "Can you take over an existing application?", "a": "Yes. We start with a review of the code and set-up." }
+      ]
+    },
+    {
+      "slug": "data-analytics",
+      "title": "Data & Analytics",
+      "icon": "bar-chart",
+      "line": "Data platforms, dashboards and reporting.",
+      "seoTitle": "Data and Analytics Services: Data Platforms and Dashboards | KOV Technologies",
+      "metaDescription": "Build data platforms, dashboards and reporting so leaders can trust the numbers and teams can answer their own questions.",
+      "headline": "One set of numbers everyone trusts",
+      "subline": "Data platforms, dashboards and reporting built on your own data.",
+      "problem": "Every team has its own spreadsheet and the numbers never match. Reports take days to produce and nobody trusts them.",
+      "gets": [
+        { "icon": "database", "title": "A shared data platform", "text": "Data from your systems brought together and cleaned." },
+        { "icon": "bar-chart", "title": "Dashboards", "text": "Live views of the measures that matter." },
+        { "icon": "file-text", "title": "Reporting", "text": "Regular and one-off reports that run themselves." },
+        { "icon": "shield-check", "title": "Data quality", "text": "Checks so errors are caught early." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Data pipelines", "Data warehouse", "Dashboards", "SAP reporting", "Self-service analytics", "Data quality"] },
+      "related": ["/services/cloud-apps-ai/ai-automation", "/services/cloud-apps-ai/cloud", "/services/cloud-apps-ai/integration"],
+      "faqs": [
+        { "q": "Do we need a data warehouse?", "a": "Not always. We start with the questions you need answered." },
+        { "q": "Can you report on SAP data?", "a": "Yes. SAP reporting is one of our areas." },
+        { "q": "Can staff build their own reports?", "a": "Yes, with governed self-service once the data is in order." }
+      ]
+    },
+    {
+      "slug": "ai-automation",
+      "title": "AI & Automation",
+      "icon": "brain",
+      "line": "AI agents, workflow automation and enterprise AI.",
+      "seoTitle": "AI and Automation Services: AI Agents and Workflow Automation | KOV Technologies",
+      "metaDescription": "Practical AI and automation: AI agents, workflow automation and enterprise AI implementation tied to real business processes.",
+      "headline": "AI that does a real job in your business",
+      "subline": "AI agents and workflow automation, built around the processes that take your team the most time.",
+      "problem": "AI is everywhere in the news and nowhere in daily work. Pilots impress in a demo and then stall because they do not fit a real process or real data.",
+      "gets": [
+        { "icon": "target", "title": "Start with a process", "text": "We pick a task that costs time today and has a clear measure." },
+        { "icon": "bot", "title": "AI agents", "text": "Assistants that read, decide and act within limits you set." },
+        { "icon": "workflow", "title": "Workflow automation", "text": "Repetitive steps automated end to end." },
+        { "icon": "shield-check", "title": "Controls", "text": "Access, data handling and human checks designed in." }
+      ],
+      "scope": { "title": "Covered", "tags": ["AI agents", "Document processing", "Workflow automation", "Knowledge assistants", "Reporting automation", "Data preparation"] },
+      "related": ["/services/cloud-apps-ai/data-analytics", "/services/cloud-apps-ai/integration", "/services/security/cloud-endpoint"],
+      "faqs": [
+        { "q": "Where should we start with AI?", "a": "With one repetitive, well-understood process. We help you choose." },
+        { "q": "Will our data stay private?", "a": "We design data handling with you before any build, and agree what can leave your environment." },
+        { "q": "Do you work with a specific AI vendor?", "a": "We choose tools to suit the job and do not tie you to one vendor." }
+      ]
+    }
+  ]
+}

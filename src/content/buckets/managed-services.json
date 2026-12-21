@@ -1,0 +1,160 @@
+{
+  "slug": "managed-services",
+  "title": "Managed Services",
+  "icon": "headset",
+  "short": "We run your IT for a predictable monthly fee.",
+  "intro": "Support, devices, monitoring, assets and backup, run by us for a fixed monthly fee. Your people get help quickly and your IT stops being a distraction.",
+  "seoTitle": "Managed IT Services | KOV Technologies",
+  "metaDescription": "Managed IT: service desk, end-user support, device as a service, monitoring, asset management and managed backup for a predictable monthly fee.",
+  "defaultSteps": [
+    { "title": "Review your setup", "text": "We learn your people, devices and systems." },
+    { "title": "Agree the service", "text": "Scope, hours and response times written down." },
+    { "title": "Onboard", "text": "Tools connected and your team told how to get help." },
+    { "title": "Run and improve", "text": "Regular reporting and fixes for repeat problems." }
+  ],
+  "pages": [
+    {
+      "slug": "service-desk",
+      "title": "Service Desk",
+      "icon": "headset",
+      "line": "L1 and L2 support for your people.",
+      "seoTitle": "IT Service Desk Outsourcing | KOV Technologies",
+      "metaDescription": "Outsourced IT service desk providing level 1 and level 2 support for your staff, with ticketing and regular reporting.",
+      "headline": "A service desk your team will actually use",
+      "subline": "L1 and L2 support for your people, with tickets tracked and reported.",
+      "problem": "Your IT team spends the day answering the same questions. Staff wait for help and nobody can see which problems keep coming back.",
+      "gets": [
+        { "icon": "ticket", "title": "Every request tracked", "text": "A ticket for each issue, with an owner and a status." },
+        { "icon": "layers", "title": "L1 and L2 support", "text": "Common problems solved on first contact, harder ones escalated." },
+        { "icon": "bar-chart", "title": "Reporting", "text": "Regular reports show volumes, response times and repeat issues." },
+        { "icon": "book", "title": "Knowledge base", "text": "Fixes written down so they are solved faster next time." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Phone", "Email", "Chat", "Password resets", "Software support", "Access requests", "Escalation"] },
+      "related": ["/services/managed-services/end-user-support", "/services/managed-services/monitoring-noc", "/services/people/dedicated-teams"],
+      "faqs": [
+        { "q": "What hours do you cover?", "a": "Hours and languages are agreed per client when we scope the service." },
+        { "q": "Do you work with our IT team?", "a": "Yes. We handle first-line support and escalate to your team by agreed rules." },
+        { "q": "Which tools do you use?", "a": "We can use your ticketing tool or provide one." }
+      ]
+    },
+    {
+      "slug": "end-user-support",
+      "title": "End-User & Desktop Support",
+      "icon": "monitor",
+      "line": "Remote and onsite support for laptops and desktops.",
+      "seoTitle": "End-User and Desktop Support Services | KOV Technologies",
+      "metaDescription": "Remote and onsite support for laptops, desktops and everyday software, including setup, patching and troubleshooting.",
+      "headline": "Laptops that just work",
+      "subline": "Remote and onsite support for the devices and software your people use every day.",
+      "problem": "A slow laptop or a failed update stops someone working. Staff lose time and IT gets pulled away from bigger tasks.",
+      "gets": [
+        { "icon": "monitor", "title": "Remote fixes", "text": "Most problems solved by connecting to the device." },
+        { "icon": "map-pin", "title": "Onsite when needed", "text": "A technician visits for hardware and setup tasks." },
+        { "icon": "refresh", "title": "Patching and updates", "text": "Devices kept up to date and consistent." },
+        { "icon": "user-plus", "title": "Joiners and leavers", "text": "New devices set up and old accounts closed on time." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Windows and Mac support", "Software installs", "Patching", "Setup of new devices", "Peripherals", "Mobile devices"] },
+      "related": ["/services/managed-services/device-as-a-service", "/services/managed-services/service-desk", "/services/hardware-software/laptops-desktops"],
+      "faqs": [
+        { "q": "Do you support remote staff?", "a": "Yes. Most fixes are done remotely wherever the person is." },
+        { "q": "Can you visit our office?", "a": "Onsite support depends on location. Tell us where and we will confirm." },
+        { "q": "Can you support Macs?", "a": "Yes, along with Windows devices." }
+      ]
+    },
+    {
+      "slug": "device-as-a-service",
+      "title": "Device as a Service",
+      "icon": "laptop",
+      "line": "Laptop, setup, support and security for one monthly fee per user.",
+      "seoTitle": "Device as a Service (DaaS) for Business | KOV Technologies",
+      "metaDescription": "Device as a Service: a laptop, setup, support and security for one monthly fee per user. No large upfront purchase.",
+      "headline": "One monthly fee per person. The laptop, the setup, the support.",
+      "subline": "Device as a Service replaces buying, setting up and supporting laptops with a single fee per user.",
+      "problem": "Buying laptops means a large upfront spend, a setup effort for every new starter, and repairs landing on your IT team. Costs are hard to forecast.",
+      "gets": [
+        { "icon": "laptop", "title": "The device", "text": "A business laptop for each person, supplied and set up." },
+        { "icon": "life-buoy", "title": "Support", "text": "Remote and onsite help when something goes wrong." },
+        { "icon": "shield-check", "title": "Security", "text": "Devices configured and protected to a standard." },
+        { "icon": "refresh", "title": "Refresh included", "text": "Devices replaced at the end of the term." }
+      ],
+      "scope": { "title": "What is in the monthly fee", "tags": ["Laptop", "Setup", "Support", "Security tools", "Replacement", "Secure disposal"] },
+      "related": ["/services/hardware-software/leasing", "/services/managed-services/end-user-support", "/services/hardware-software/lifecycle-disposal"],
+      "faqs": [
+        { "q": "How is the fee calculated?", "a": "It is a fee per user per month, based on the device and service level you choose." },
+        { "q": "What happens when someone leaves?", "a": "The device is collected, wiped and reassigned, and the fee adjusts under your agreement." },
+        { "q": "Can we add users as we grow?", "a": "Yes. Adding and removing users is part of the service." }
+      ]
+    },
+    {
+      "slug": "monitoring-noc",
+      "title": "Infrastructure Monitoring & NOC",
+      "icon": "activity",
+      "line": "Servers, networks and cloud watched and fixed.",
+      "seoTitle": "Infrastructure Monitoring and NOC Services | KOV Technologies",
+      "metaDescription": "Monitoring of servers, networks and cloud with a network operations centre that alerts, triages and fixes problems.",
+      "headline": "Spot problems before your users do",
+      "subline": "We watch your servers, network and cloud and act when something goes wrong.",
+      "problem": "Outages are usually reported by customers or staff first. By then the damage is done and the cause is hard to trace.",
+      "gets": [
+        { "icon": "activity", "title": "Constant monitoring", "text": "Health and performance of key systems tracked continuously." },
+        { "icon": "bell", "title": "Useful alerts", "text": "Alerts tuned to what matters, not a flood of noise." },
+        { "icon": "wrench", "title": "Triage and fixes", "text": "Issues investigated and fixed, or escalated by agreed rules." },
+        { "icon": "bar-chart", "title": "Trend reports", "text": "Reports show capacity and recurring faults." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Servers", "Networks", "Cloud services", "Storage", "Backups", "Websites", "Certificates"] },
+      "related": ["/services/infrastructure/network", "/services/managed-services/service-desk", "/services/security/managed-soc"],
+      "faqs": [
+        { "q": "Do you monitor cloud as well as on-premise?", "a": "Yes. We monitor on-premise, cloud and hybrid systems." },
+        { "q": "What happens at night?", "a": "Coverage hours are agreed when we scope the service." },
+        { "q": "Is this the same as a security operations centre?", "a": "No. Monitoring covers availability and performance. Security monitoring is under Security." }
+      ]
+    },
+    {
+      "slug": "asset-management",
+      "title": "IT Asset Management",
+      "icon": "package",
+      "line": "A single record of every device and licence.",
+      "seoTitle": "IT Asset Management Services | KOV Technologies",
+      "metaDescription": "IT asset management: a single, accurate record of devices and software licences, with lifecycle and renewal tracking.",
+      "headline": "Know what you own, where it is and when it expires",
+      "subline": "A single, accurate record of your devices and licences, kept up to date for you.",
+      "problem": "Spreadsheets go stale. You cannot say how many laptops you own, who has them or which licences are about to renew.",
+      "gets": [
+        { "icon": "list", "title": "A complete register", "text": "Every device and licence recorded with owner and location." },
+        { "icon": "calendar", "title": "Lifecycle tracking", "text": "Warranty, renewal and refresh dates tracked." },
+        { "icon": "scissors", "title": "Waste found", "text": "Unused licences and idle devices identified." },
+        { "icon": "clipboard-check", "title": "Audit ready", "text": "Records you can show to auditors and insurers." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Laptops and desktops", "Servers", "Phones", "Software licences", "Subscriptions", "Warranties"] },
+      "related": ["/services/hardware-software/software-licensing", "/services/hardware-software/lifecycle-disposal", "/services/managed-services/end-user-support"],
+      "faqs": [
+        { "q": "How do you build the first register?", "a": "We combine discovery tools, your purchase records and a physical check where needed." },
+        { "q": "Does it include equipment you did not buy from us?", "a": "Yes. We record everything regardless of source." }
+      ]
+    },
+    {
+      "slug": "managed-backup",
+      "title": "Managed Backup",
+      "icon": "database-backup",
+      "line": "Backups run, monitored and tested for you.",
+      "seoTitle": "Managed Backup Services | KOV Technologies",
+      "metaDescription": "Managed backup: we run, monitor and test your backups so you can recover data and systems when something goes wrong.",
+      "headline": "Backups someone is actually watching",
+      "subline": "We run your backups, check them every day and test that they restore.",
+      "problem": "Backups fail quietly. Nobody notices until the day a file, a server or a whole site has to be recovered.",
+      "gets": [
+        { "icon": "eye", "title": "Daily checks", "text": "Backup jobs checked and failures fixed." },
+        { "icon": "check", "title": "Restore tests", "text": "Regular test restores to prove the data is usable." },
+        { "icon": "cloud", "title": "Offsite copies", "text": "Copies kept away from the systems they protect." },
+        { "icon": "bar-chart", "title": "Reporting", "text": "Reports show what is protected and what is not." }
+      ],
+      "scope": { "title": "Covered", "tags": ["Servers", "Laptops", "Email and files", "Databases", "Cloud workloads", "Offsite copies"] },
+      "related": ["/services/infrastructure/backup-dr", "/services/security/breach-recovery", "/services/managed-services/monitoring-noc"],
+      "faqs": [
+        { "q": "What do you back up?", "a": "Servers, databases, files, email and cloud workloads, based on what you tell us matters." },
+        { "q": "How fast can data be restored?", "a": "Recovery times are agreed per system and tested." },
+        { "q": "Can you protect us from ransomware?", "a": "Offsite and protected copies are a core defence. See Ransomware and Breach Recovery for response." }
+      ]
+    }
+  ]
+}

@@ -15,7 +15,7 @@ const GROUPS: { heading: string; faqs: { q: string; a: string }[] }[] = [
     heading: "About KOV",
     faqs: [
       { q: "What does KOV Technologies do?", a: "KOV Technologies is a single partner for IT hardware, software, and services. We help organizations source technology, implement and integrate enterprise platforms, secure and manage their IT, and staff specialist talent — end to end." },
-      { q: "Where is KOV located and which regions do you serve?", a: "KOV Technologies is a brand of KOV Enterprises LLP, headquartered in Pune, India. We serve clients worldwide." },
+      { q: "Where is KOV located and which regions do you serve?", a: "KOV Technologies is a brand of KOV Enterprises LLP, headquartered in India. We serve clients worldwide." },
       { q: "What size of company do you work with?", a: "We work with both mid-market enterprises and SMBs, as well as startups and government clients. Our flexible engagement models scale to the size and maturity of your organization." },
     ],
   },

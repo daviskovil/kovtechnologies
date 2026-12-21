@@ -118,7 +118,7 @@ const SECTIONS: LegalSection[] = [
     id: "governing-law",
     heading: "Governing law and dispute resolution",
     body: [
-      "These Terms are governed by the laws of India, without regard to its conflict-of-laws principles. Subject to any dispute resolution provisions in a specific Order, the courts of Pune, Maharashtra, India will have exclusive jurisdiction over disputes arising from or relating to these Terms and your use of the Site.",
+      "These Terms are governed by the laws of India, without regard to its conflict-of-laws principles. Subject to any dispute resolution provisions in a specific Order, the courts of Maharashtra, India will have exclusive jurisdiction over disputes arising from or relating to these Terms and your use of the Site.",
       "Where an Order specifies a different governing law or forum for a particular engagement, the terms of that Order will govern with respect to that engagement.",
     ],
   },
@@ -133,7 +133,7 @@ const SECTIONS: LegalSection[] = [
     id: "contact",
     heading: "Contact us",
     body: [
-      "If you have questions about these Terms, please contact us at info@kovtechnologies.com, or write to us at A 19, Deepmala Complex, Kokane Chowk, Pimple Saudagar, Pune 411027, India.",
+      "If you have questions about these Terms, please contact us at info@kovtechnologies.com, or use the postal address on our Contact page.",
     ],
   },
 ];
