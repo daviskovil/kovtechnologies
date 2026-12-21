@@ -47,7 +47,7 @@ export function SiteHeader() {
         <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
           {NAV.map((entry) =>
             entry.mega ? (
-              <div key={entry.label} className="static" onMouseEnter={() => setActive(entry.label)} onMouseLeave={() => setActive(null)}
+              <div key={entry.label} className="static flex h-20 items-center" onMouseEnter={() => setActive(entry.label)} onMouseLeave={() => setActive(null)}
                 onFocus={() => setActive(entry.label)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setActive(null); }}>
                 <Link href={entry.href} className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-semibold text-ink/80 transition hover:text-cobalt">
                   {entry.label}
