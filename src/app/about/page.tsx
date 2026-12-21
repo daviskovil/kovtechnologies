@@ -8,7 +8,7 @@ import { Globe2, HeartHandshake, Gauge, ShieldCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "About KOV Technologies",
   description:
-    "KOV Technologies is your single partner for IT hardware, software, and services — with a management team that has delivered large IT projects across the Americas, EMEA, and APAC.",
+    "KOV Technologies is your single partner for IT hardware, software, and services — delivered by an India-based team serving clients worldwide.",
 };
 
 const VALUES = [
@@ -16,13 +16,6 @@ const VALUES = [
   { icon: Gauge, title: "Delivery that scales", desc: "Flexible engagement models, from project-based work to long-term managed services." },
   { icon: Globe2, title: "Global reach, local touch", desc: "On-ground presence with an offshore delivery model for speed, cost, and coverage." },
   { icon: ShieldCheck, title: "Secure by default", desc: "Security and compliance are built into everything we deliver, not bolted on later." },
-];
-
-const STATS = [
-  { k: "3", v: "Regions served" },
-  { k: "20+", v: "Years leadership experience" },
-  { k: "50+", v: "Technologies covered" },
-  { k: "24/7", v: "Support & delivery" },
 ];
 
 export default function AboutPage() {
@@ -61,8 +54,7 @@ export default function AboutPage() {
                 align="left"
               />
               <p className="mt-6 leading-relaxed text-slate">
-                Our management team has spent decades delivering large IT projects across the
-                Americas, EMEA, and APAC. We started KOV to give growing enterprises and SMBs a
+                Our team delivers IT projects for clients around the world from India. We started KOV to give growing enterprises and SMBs a
                 single, trusted partner — one that can source a laptop fleet, stand up a cloud
                 platform, secure the whole environment, and staff the experts to run it.
               </p>
@@ -92,20 +84,6 @@ export default function AboutPage() {
                 </span>
                 <h3 className="mt-5 text-base font-bold text-cobalt">{v.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate">{v.desc}</p>
-              </div>
-            ))}
-          </div>
-        </Container>
-      </section>
-
-      {/* Stats (dark) */}
-      <section className="section-dark py-16">
-        <Container>
-          <div className="grid gap-8 text-center sm:grid-cols-4">
-            {STATS.map((s) => (
-              <div key={s.v}>
-                <p className="font-display text-4xl font-extrabold text-white">{s.k}</p>
-                <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-cobalt-100">{s.v}</p>
               </div>
             ))}
           </div>

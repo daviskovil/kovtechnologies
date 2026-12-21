@@ -28,7 +28,7 @@ export function ServiceDetail({ service: s, base = DEFAULT_BASE }: { service: Se
         name: "KOV Technologies",
         url: SITE,
       },
-      areaServed: ["United States", "Worldwide"],
+      areaServed: "Worldwide",
     },
     {
       "@context": "https://schema.org",
@@ -74,57 +74,6 @@ export function ServiceDetail({ service: s, base = DEFAULT_BASE }: { service: Se
               <Button href="/contact/" variant="cta" withArrow>{s.ctaLabel ?? "Book a Call"}</Button>
               <Button href={base.href} variant="outline">All {base.label}</Button>
             </div>
-          </div>
-
-          {/* quick stat chips */}
-          <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4">
-            {s.stats.map((st) => (
-              <div key={st.label} className="rounded-2xl border border-cobalt/10 bg-white/70 px-5 py-4 backdrop-blur">
-                <p className="font-display text-2xl font-extrabold text-cobalt">{st.value}</p>
-                <p className="mt-1 text-xs font-semibold text-slate">{st.label}</p>
-              </div>
-            ))}
-          </div>
-        </Container>
-      </section>
-
-      {/* Overview + AEO answer box */}
-      <section className="py-20">
-        <Container>
-          <div className="mx-auto max-w-3xl">
-            <span className="eyebrow mb-4">
-              <span className="h-1.5 w-1.5 rounded-full bg-flame" /> Overview
-            </span>
-            <h2 className="text-2xl font-bold text-cobalt sm:text-3xl">
-              {s.overviewHeading ?? `What are ${s.title.toLowerCase()}?`}
-            </h2>
-
-            <div className="mt-6 rounded-2xl border border-cobalt/10 bg-mist p-6">
-              <div className="mb-2 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-flame">
-                <Sparkles className="h-4 w-4" /> Quick answer
-              </div>
-              <p className="text-lg font-medium leading-relaxed text-ink">{s.answer}</p>
-            </div>
-
-            <div className="mt-6 space-y-5">
-              {s.overview.map((p, i) => (
-                <p key={i} className="text-lg leading-relaxed text-slate">{p}</p>
-              ))}
-            </div>
-          </div>
-        </Container>
-      </section>
-
-      {/* Stats band */}
-      <section className="section-dark py-16">
-        <Container>
-          <div className="grid gap-8 text-center sm:grid-cols-4">
-            {s.stats.map((st) => (
-              <div key={st.label}>
-                <p className="font-display text-4xl font-extrabold text-white">{st.value}</p>
-                <p className="mt-2 text-sm font-semibold uppercase tracking-wide text-cobalt-100">{st.label}</p>
-              </div>
-            ))}
           </div>
         </Container>
       </section>

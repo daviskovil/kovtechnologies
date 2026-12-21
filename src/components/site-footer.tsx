@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { MapPin, Phone, Mail, Linkedin } from "lucide-react";
+import { MapPin, Mail, Linkedin } from "lucide-react";
 import { Container } from "@/components/ui/container";
 
 const COLS = [
@@ -83,10 +83,6 @@ export function SiteFooter() {
             <h4 className="text-xs font-bold uppercase tracking-[0.14em] text-cobalt">Get in touch</h4>
             <ul className="mt-5 space-y-4 text-sm text-slate">
               <li className="flex items-start gap-3">
-                <Phone className="mt-0.5 h-4 w-4 shrink-0 text-flame" />
-                <span>+1 (347) 516-8555</span>
-              </li>
-              <li className="flex items-start gap-3">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-flame" />
                 <a href="mailto:info@kovtechnologies.com" className="hover:text-cobalt">
                   info@kovtechnologies.com
@@ -94,11 +90,7 @@ export function SiteFooter() {
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-flame" />
-                <span>Franklin Ave, Garden City,<br />New York, NY 11530, US</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-flame" />
-                <span>Deepmala Complex, Kokane<br />Chowk, Pune 411027, India</span>
+                <span>A 19, Deepmala Complex, Kokane Chowk,<br />Pimple Saudagar, Pune 411027, India</span>
               </li>
             </ul>
           </div>
@@ -106,7 +98,7 @@ export function SiteFooter() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-ink/10 pt-8 text-sm text-slate sm:flex-row">
           <p>© {new Date().getFullYear()} KOV Technologies. All rights reserved.</p>
-          <p>Delivering across the Americas, EMEA &amp; APAC.</p>
+          <p>An India-based team serving clients worldwide.</p>
         </div>
       </Container>
     </footer>

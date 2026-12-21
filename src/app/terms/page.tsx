@@ -13,7 +13,7 @@ const SECTIONS: LegalSection[] = [
     id: "acceptance",
     heading: "Acceptance of terms",
     body: [
-      "These Terms & Conditions (“Terms”) govern your access to and use of the website located at kovtechnologies.com (the “Site”) and any services described on it (collectively, the “Services”), operated by KOV Enterprises LLP and its affiliates, trading as KOV Technologies (“KOV,” “we,” “us,” or “our”).",
+      "These Terms & Conditions (“Terms”) govern your access to and use of the website located at kovtechnologies.com (the “Site”) and any services described on it (collectively, the “Services”), operated by KOV Enterprises LLP, an Indian limited liability partnership, trading as KOV Technologies (“KOV,” “we,” “us,” or “our”).",
       "By accessing or using the Site, submitting an inquiry, or engaging KOV for Services, you agree to be bound by these Terms. If you do not agree, please do not use the Site or engage our Services. If you are using the Site on behalf of an organization, you represent that you have the authority to bind that organization to these Terms.",
     ],
   },
@@ -133,7 +133,7 @@ const SECTIONS: LegalSection[] = [
     id: "contact",
     heading: "Contact us",
     body: [
-      "If you have questions about these Terms, please contact us at info@kovtechnologies.com or +1 (347) 516-8555, or write to us at Franklin Ave, Garden City, New York, NY 11530, USA, or A19, Deepmala Complex, Kokane Chowk, Pimple Saudagar, Pune 411027, India.",
+      "If you have questions about these Terms, please contact us at info@kovtechnologies.com, or write to us at A 19, Deepmala Complex, Kokane Chowk, Pimple Saudagar, Pune 411027, India.",
     ],
   },
 ];
