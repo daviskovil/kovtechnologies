@@ -7,7 +7,7 @@ import { LeadForm } from "@/components/lead-form";
 import { SITE_URL } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Incident Response Subcontractor for Security Firms | KOV Technologies",
+  title: "Incident Response Subcontractor for Security Firms",
   description:
     "Overflow incident response for cybersecurity firms and MSSPs: digital forensics and breach recovery specialists who work under your brand and leave the client with you.",
   alternates: { canonical: "/partners/incident-response/" },

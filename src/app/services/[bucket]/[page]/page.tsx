@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ServicePageView } from "@/components/service-page";
+import { LongformPage } from "@/components/longform-page";
+import { getLongform } from "@/lib/longform";
 import { BUCKETS, getBucket, getPage } from "@/content/site";
 
 export const dynamicParams = false;
@@ -24,5 +26,14 @@ export default async function Page({ params }: { params: Promise<{ bucket: strin
   const b = getBucket(bucket);
   const s = getPage(bucket, page);
   if (!b || !s) notFound();
-  return <ServicePageView bucket={b} page={s} />;
+  const doc = getLongform(bucket, page);
+  if (!doc) return <ServicePageView bucket={b} page={s} />;
+  return (
+    <LongformPage
+      path={`/services/${bucket}/${page}/`}
+      crumbs={[{ label: "Home", href: "/" }, { label: "Services", href: "/services/" }, { label: b.title, href: `/services/${b.slug}/` }, { label: s.title }]}
+      eyebrow={b.title} headline={s.headline} subline={s.subline} name={s.title} description={s.metaDescription}
+      cards={s.gets} doc={doc} related={s.related} proof={s.proof === "sap"}
+    />
+  );
 }

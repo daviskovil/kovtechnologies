@@ -122,3 +122,25 @@ h1, h2, h3, h4 {
 @media (prefers-reduced-motion: reduce) {
   .kov-float, .kov-pulse, .kov-flow, .kov-spin-slow { animation: none; }
 }
+
+/* Long-form service copy */
+.longform { color: var(--color-slate); font-size: 1.0625rem; line-height: 1.8; }
+.longform h2 { color: var(--color-cobalt); font-size: 1.75rem; font-weight: 800; line-height: 1.25; margin: 3.5rem 0 1rem; padding-top: 2.5rem; border-top: 1px solid rgb(11 14 31 / 0.08); scroll-margin-top: 6.5rem; }
+.longform h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.longform h3 { color: var(--color-cobalt); font-size: 1.2rem; font-weight: 700; margin: 2rem 0 0.5rem; }
+.longform p { margin: 1rem 0; }
+.longform strong { color: var(--color-ink); }
+.longform a { color: var(--color-cobalt); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.longform ul, .longform ol { margin: 1rem 0; padding-left: 1.4rem; }
+.longform ul { list-style: disc; }
+.longform ol { list-style: decimal; }
+.longform li { margin: 0.4rem 0; }
+.longform li::marker { color: var(--color-flame); font-weight: 700; }
+.longform blockquote { margin: 1.75rem 0; padding: 1.25rem 1.5rem; border-left: 4px solid var(--color-flame); background: var(--color-mist); border-radius: 0 1rem 1rem 0; }
+.longform blockquote p { margin: 0.35rem 0; }
+.longform .table-wrap { overflow-x: auto; margin: 1.75rem 0; border: 1px solid rgb(11 14 31 / 0.1); border-radius: 1rem; }
+.longform table { width: 100%; min-width: 36rem; border-collapse: collapse; font-size: 0.925rem; line-height: 1.6; }
+.longform th { background: var(--color-cobalt); color: #fff; text-align: left; padding: 0.8rem 1rem; font-weight: 700; }
+.longform td { padding: 0.75rem 1rem; border-top: 1px solid rgb(11 14 31 / 0.08); vertical-align: top; }
+.longform tbody tr:nth-child(even) { background: var(--color-mist); }
+.longform td:first-child { font-weight: 600; color: var(--color-ink); }

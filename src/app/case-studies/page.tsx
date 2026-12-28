@@ -4,7 +4,7 @@ import { CtaBand } from "@/components/cta-band";
 import { SAP_CASE } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Case Studies | KOV Technologies",
+  title: "Case Studies",
   description: "Real engagements: how KOV built and kept a dedicated SAP team for a large infrastructure company.",
   alternates: { canonical: "/case-studies/" },
 };

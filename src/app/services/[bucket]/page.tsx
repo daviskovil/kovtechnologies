@@ -8,6 +8,8 @@ import { CtaBand } from "@/components/cta-band";
 import { JsonLd } from "@/components/json-ld";
 import { Icon } from "@/components/icon";
 import { Breadcrumbs } from "@/components/service-page";
+import { LongformPage } from "@/components/longform-page";
+import { getLongform } from "@/lib/longform";
 import { BUCKETS, SITE_URL, getBucket, type ServicePage } from "@/content/site";
 
 export const dynamicParams = false;
@@ -41,6 +43,18 @@ export default async function BucketPage({ params }: { params: Promise<{ bucket:
   const { bucket } = await params;
   const b = getBucket(bucket);
   if (!b) notFound();
+  const doc = getLongform(b.slug, "overview");
+  if (doc) {
+    return (
+      <LongformPage
+        path={`/services/${b.slug}/`}
+        crumbs={[{ label: "Home", href: "/" }, { label: "Services", href: "/services/" }, { label: b.title }]}
+        eyebrow="Services" headline={b.title} subline={b.intro} name={b.title} description={b.metaDescription}
+        cards={b.pages.map((p) => ({ icon: p.icon, title: p.title, text: p.line, href: `/services/${b.slug}/${p.slug}/` }))}
+        doc={doc} related={["/services/cloud-apps-ai/enterprise-apps", "/services/managed-services", "/services/security"]} proof
+      />
+    );
+  }
   const ld = [{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
     { "@type": "ListItem", position: 2, name: "Services", item: `${SITE_URL}/services/` },

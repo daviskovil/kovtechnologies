@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const c = BLOG_CATEGORIES.find((x) => x.slug === slug);
   if (!c) return {};
-  return { title: `${c.title} Insights | KOV Technologies`, description: `Articles on ${c.title.toLowerCase()} from KOV Technologies.`, alternates: { canonical: `/category/${c.slug}/` } };
+  return { title: `${c.title} Insights`, description: `Articles on ${c.title.toLowerCase()} from KOV Technologies.`, alternates: { canonical: `/category/${c.slug}/` } };
 }
 
 export default async function CategoryPage({ params }: { params: Promise<{ slug: string }> }) {
