@@ -50,8 +50,10 @@ export function diagram(kind: string, text: string): string | null {
         ? `<div class="d-end">${esc(a)}</div>`
         : `<div class="d-branch"><div class="d-q">${esc(q)}</div><div class="d-yes">Yes</div><div class="d-a">${esc(a)}</div></div><div class="d-no">No</div>`).join("")}</div>`;
     // when | you provide | they deliver
-    case "timeline":
-      return `<ol class="d-time">${r.map(([w, you, them]) => `<li><p class="d-when">${esc(w)}</p><div><p><em>You</em>${esc(you)}</p><p><em>Engineer</em>${esc(them)}</p></div></li>`).join("")}</ol>`;
+    case "timeline": {
+      const h = r[0][0] === "head" ? r.shift()! : ["head", "You", "Engineer"];
+      return `<ol class="d-time">${r.map(([w, you, them]) => `<li><p class="d-when">${esc(w)}</p><div><p><em>${esc(h[1])}</em>${esc(you)}</p><p><em>${esc(h[2])}</em>${esc(them)}</p></div></li>`).join("")}</ol>`;
+    }
     // label | start % | width %     (last line: shared | start % | width % | caption)
     case "overlap": {
       const shared = r.find((x) => x[0] === "shared")!;

@@ -14,7 +14,7 @@ export const NAV: NavEntry[] = [
       items: b.pages.map((p) => ({ title: p.title, href: `/services/${b.slug}/${p.slug}/` })),
     })),
   },
-  { label: "Partners", href: "/partners/incident-response/" },
+  { label: "Claude Implementation for Enterprises", href: "/claude-implementation/" },
   { label: "Case Studies", href: "/case-studies/" },
   { label: "Insights", href: "/blog/" },
   { label: "About", href: "/about/" },

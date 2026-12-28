@@ -29,6 +29,7 @@ for f in sorted((ROOT / "src" / "content" / "buckets").glob("*.json")):
     SERVICES.append((b["slug"], "SERVICES", b["title"], b["short"]))
     for pg in b["pages"]:
         SERVICES.append((f'{b["slug"]}_{pg["slug"]}', b["title"].upper(), pg["title"], pg["line"]))
+SERVICES.append(("claude-implementation", "ENTERPRISE AI", "Claude Implementation for Enterprises", "From first use case to company-wide rollout"))
 SERVICES.append(("partners-incident-response", "FOR SECURITY FIRMS", "Overflow Incident Response", "Forensics and recovery, under your brand"))
 
 

@@ -18,6 +18,7 @@ const COLS = [
       { label: "About", href: "/about/" },
       { label: "Case Studies", href: "/case-studies/" },
       { label: "Insights", href: "/blog/" },
+      { label: "Claude Implementation", href: "/claude-implementation/" },
       { label: "Partners", href: "/partners/incident-response/" },
       { label: "Contact", href: "/contact/" },
     ],
