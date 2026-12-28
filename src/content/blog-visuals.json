@@ -1,0 +1,321 @@
+{
+ "cost-optimization-strategies-with-sap-on-cloud-platforms": {
+  "topic": "SAP on Cloud",
+  "style": "steps",
+  "title": "SAP Cloud Cost Control",
+  "points": [
+   "Right-size",
+   "Schedule idle",
+   "Commit usage",
+   "Monitor"
+  ]
+ },
+ "sap-internet-of-things-iot-driving-smart-manufacturing-logistics": {
+  "topic": "Supply Chain",
+  "style": "steps",
+  "title": "SAP IoT",
+  "points": [
+   "Sensors",
+   "Data stream",
+   "SAP process",
+   "Action"
+  ]
+ },
+ "future-proofing-your-business-with-sap-ai-machine-learning": {
+  "topic": "AI & Automation",
+  "style": "list",
+  "title": "SAP AI and Machine Learning",
+  "points": [
+   "Forecast demand",
+   "Match invoices",
+   "Spot risk",
+   "Automate steps"
+  ]
+ },
+ "cloud-vs-on-premise-sap-solutions-which-is-right-for-you": {
+  "topic": "SAP on Cloud",
+  "style": "versus",
+  "title": "Cloud vs On-Premise",
+  "points": [
+   "Cloud",
+   "Elastic scale",
+   "On-Premise",
+   "Full control"
+  ]
+ },
+ "the-role-of-sap-extended-warehouse-management-ewm-in-modern-logistics": {
+  "topic": "Supply Chain",
+  "style": "steps",
+  "title": "SAP EWM",
+  "points": [
+   "Inbound",
+   "Putaway",
+   "Pick and pack",
+   "Ship"
+  ]
+ },
+ "why-sap-integration-is-critical-for-a-seamless-digital-transformation": {
+  "topic": "SAP on Cloud",
+  "style": "steps",
+  "title": "SAP Integration",
+  "points": [
+   "ERP",
+   "BTP and APIs",
+   "CRM",
+   "Third party"
+  ]
+ },
+ "harnessing-the-power-of-sap-grc-for-risk-and-compliance-management": {
+  "topic": "Security & Compliance",
+  "style": "list",
+  "title": "SAP GRC",
+  "points": [
+   "Segregation of duties",
+   "Access risk",
+   "Control testing",
+   "Audit ready"
+  ]
+ },
+ "sap-cx-redefining-customer-experience-in-the-digital-age": {
+  "topic": "SAP Core",
+  "style": "steps",
+  "title": "SAP Customer Experience",
+  "points": [
+   "Commerce",
+   "Marketing",
+   "Sales",
+   "Service"
+  ]
+ },
+ "maximizing-business-agility-with-sap-s-4hana-migration": {
+  "topic": "SAP Core",
+  "style": "versus",
+  "title": "S/4HANA Migration",
+  "points": [
+   "Greenfield",
+   "New build",
+   "Brownfield",
+   "Convert in place"
+  ]
+ },
+ "leveraging-sap-data-intelligence-for-smarter-decision-making": {
+  "topic": "Data & Analytics",
+  "style": "steps",
+  "title": "SAP Data Intelligence",
+  "points": [
+   "Connect",
+   "Pipeline",
+   "Govern",
+   "Decide"
+  ]
+ },
+ "automating-workflows-with-sap-intelligent-rpa-irpa": {
+  "topic": "AI & Automation",
+  "style": "steps",
+  "title": "SAP Intelligent RPA",
+  "points": [
+   "Find task",
+   "Build bot",
+   "Handle exceptions",
+   "Scale"
+  ]
+ },
+ "driving-insights-with-sap-analytics-cloud": {
+  "topic": "Data & Analytics",
+  "style": "steps",
+  "title": "SAP Analytics Cloud",
+  "points": [
+   "BI",
+   "Planning",
+   "Predict",
+   "Act"
+  ]
+ },
+ "understanding-the-sap-clean-core-approach": {
+  "topic": "SAP Core",
+  "style": "versus",
+  "title": "Clean Core",
+  "points": [
+   "In the core",
+   "Standard SAP",
+   "On BTP",
+   "Your extensions"
+  ]
+ },
+ "enhancing-user-experience-with-sap-fiori": {
+  "topic": "SAP Core",
+  "style": "versus",
+  "title": "SAP Fiori",
+  "points": [
+   "Classic GUI",
+   "Dense screens",
+   "Fiori",
+   "Role-based apps"
+  ]
+ },
+ "enhancing-supply-chain-management-with-sap-ibp": {
+  "topic": "Supply Chain",
+  "style": "steps",
+  "title": "SAP IBP",
+  "points": [
+   "Demand",
+   "Supply",
+   "Inventory",
+   "Scenarios"
+  ]
+ },
+ "optimizing-hr-with-sap-successfactors-implementation": {
+  "topic": "SAP Core",
+  "style": "steps",
+  "title": "SuccessFactors",
+  "points": [
+   "Core HR",
+   "Recruit",
+   "Perform",
+   "Pay"
+  ]
+ },
+ "sap-for-sustainability-driving-change-in-business-practices": {
+  "topic": "Data & Analytics",
+  "style": "steps",
+  "title": "SAP Sustainability",
+  "points": [
+   "Measure",
+   "Report",
+   "Reduce",
+   "Repeat"
+  ]
+ },
+ "top-use-cases-for-sap-business-technology-platform-btp": {
+  "topic": "SAP on Cloud",
+  "style": "list",
+  "title": "SAP BTP Use Cases",
+  "points": [
+   "Extensions",
+   "Integration",
+   "Analytics",
+   "AI services"
+  ]
+ },
+ "how-ai-is-transforming-sap-applications": {
+  "topic": "AI & Automation",
+  "style": "list",
+  "title": "AI in SAP",
+  "points": [
+   "Copilots",
+   "Predictions",
+   "Document handling",
+   "Automation"
+  ]
+ },
+ "find-the-best-sap-freelancers-expert-solutions": {
+  "topic": "IT Staffing",
+  "style": "steps",
+  "title": "Hiring SAP Freelancers",
+  "points": [
+   "Brief",
+   "Source",
+   "Vet",
+   "Start"
+  ]
+ },
+ "sap-btp-services-cloud-solutions-for-business-growth": {
+  "topic": "SAP on Cloud",
+  "style": "steps",
+  "title": "SAP BTP Services",
+  "points": [
+   "Build",
+   "Integrate",
+   "Extend",
+   "Grow"
+  ]
+ },
+ "sap-btp-implementation-your-guide-to-success": {
+  "topic": "SAP on Cloud",
+  "style": "steps",
+  "title": "BTP Implementation",
+  "points": [
+   "Governance",
+   "First use case",
+   "Prove",
+   "Scale"
+  ]
+ },
+ "complete-guide-to-sap-basis-s-4-hana": {
+  "topic": "SAP Core",
+  "style": "list",
+  "title": "SAP Basis and S/4HANA",
+  "points": [
+   "Install",
+   "Monitor",
+   "Secure",
+   "Upgrade"
+  ]
+ },
+ "strategies-for-successful-offshore-collaboration-in-it-projects": {
+  "topic": "IT Staffing",
+  "style": "list",
+  "title": "Offshore Collaboration",
+  "points": [
+   "Clear ownership",
+   "Overlap hours",
+   "Shared tools",
+   "Written hand-over"
+  ]
+ },
+ "ensuring-cybersecurity-in-staff-augmentation-best-practices-for-it-leaders": {
+  "topic": "Security & Compliance",
+  "style": "list",
+  "title": "Secure Staff Augmentation",
+  "points": [
+   "Least privilege",
+   "Onboarding",
+   "Monitored access",
+   "Offboarding"
+  ]
+ },
+ "navigating-the-talent-landscape": {
+  "topic": "IT Staffing",
+  "style": "steps",
+  "title": "The IT Talent Mix",
+  "points": [
+   "Permanent",
+   "Contract",
+   "Offshore",
+   "Flexible"
+  ]
+ },
+ "the-role-of-it-staff-augmentation-in-accelerating-project-delivery": {
+  "topic": "IT Staffing",
+  "style": "steps",
+  "title": "Staff Augmentation",
+  "points": [
+   "Need",
+   "Match",
+   "Integrate",
+   "Deliver"
+  ]
+ },
+ "building-high-performing-it-teams": {
+  "topic": "IT Staffing",
+  "style": "list",
+  "title": "High-Performing IT Teams",
+  "points": [
+   "Mixed skills",
+   "Clear ownership",
+   "Learning culture",
+   "Right model"
+  ]
+ },
+ "effective-it-resource-management-balancing-staff-augmentation-and-in-house-teams": {
+  "topic": "IT Staffing",
+  "style": "versus",
+  "title": "Balancing the Team",
+  "points": [
+   "In-house",
+   "Core knowledge",
+   "Augmented",
+   "Flexible skills"
+  ]
+ }
+}
