@@ -1,6 +1,18 @@
 import fs from "node:fs";
 import path from "node:path";
-import { marked } from "marked";
+import { Marked } from "marked";
+import { diagram } from "@/lib/diagrams";
+
+const marked = new Marked({
+  gfm: true,
+  renderer: {
+    // ```kind blocks become diagrams; ~~~more blocks become collapsible detail.
+    code({ text, lang }) {
+      if (lang === "more") return `<details class="d-more"><summary>Read the detail</summary><div>${new Marked({ gfm: true }).parse(text, { async: false })}</div></details>`;
+      return diagram(lang ?? "", text) ?? false;
+    },
+  },
+});
 
 export type Longform = {
   html: string;
@@ -29,7 +41,7 @@ export function getLongform(bucket: string, page: string): Longform | null {
     });
 
   const toc: Longform["toc"] = [];
-  let html = marked.parse(body, { async: false, gfm: true }) as string;
+  let html = marked.parse(body, { async: false }) as string;
   html = html
     .replace(/<h2>(.*?)<\/h2>/g, (_, title: string) => {
       const plain = title.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#39;/g, "'").replace(/&quot;/g, '"');
@@ -37,8 +49,8 @@ export function getLongform(bucket: string, page: string): Longform | null {
       toc.push({ id, title: plain });
       return `<h2 id="${id}">${title}</h2>`;
     })
-    .replace(/<table>/g, '<div class="table-wrap"><table>')
-    .replace(/<\/table>/g, "</table></div>");
+    // Wrap plain markdown tables only; diagram tables bring their own wrapper.
+    .replace(/<table>[\s\S]*?<\/table>/g, '<div class="table-wrap">$&</div>');
 
   return { html, toc, faqs };
 }

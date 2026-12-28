@@ -71,7 +71,7 @@ export function LongformPage({
 
       <section className="py-16">
         <Container>
-          <div className="grid gap-12 lg:grid-cols-[260px_minmax(0,1fr)]">
+          <div className="grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[260px_minmax(0,1fr)]">
             <aside className="hidden lg:block">
               <div className="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto">
                 <p className="text-xs font-bold uppercase tracking-wider text-flame">On this page</p>
@@ -81,7 +81,7 @@ export function LongformPage({
                 <Link href="/contact/" className="mt-6 inline-flex items-center gap-2 rounded-full bg-cta px-5 py-2.5 text-sm font-semibold text-white">Book a call <ArrowRight className="h-4 w-4" /></Link>
               </div>
             </aside>
-            <article className="max-w-3xl">
+            <article className="min-w-0 max-w-4xl">
               <div className="longform" dangerouslySetInnerHTML={{ __html: doc.html }} />
               <h2 id="faq" className="mt-14 scroll-mt-28 border-t border-ink/8 pt-10 text-3xl font-extrabold text-cobalt">Frequently asked questions</h2>
               <div className="mt-6 divide-y divide-ink/10 border-y border-ink/10">
