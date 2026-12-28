@@ -73,12 +73,12 @@ export function LongformPage({
         <Container>
           <div className="grid grid-cols-[minmax(0,1fr)] gap-12 lg:grid-cols-[260px_minmax(0,1fr)]">
             <aside className="hidden lg:block">
-              <div className="sticky top-28 max-h-[calc(100vh-8rem)] overflow-y-auto">
+              <div className="sticky top-24 flex max-h-[calc(100vh-7rem)] flex-col">
                 <p className="text-xs font-bold uppercase tracking-wider text-flame">On this page</p>
-                <ul className="mt-4 space-y-2.5 border-l border-ink/10 pl-4">
-                  {toc.map((t) => <li key={t.id}><a href={`#${t.id}`} className="text-sm leading-snug text-slate hover:text-cobalt">{t.title}</a></li>)}
+                <ul className="mt-3 min-h-0 overflow-y-auto border-l border-ink/10 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                  {toc.map((t) => <li key={t.id}><a href={`#${t.id}`} title={t.title} className="block truncate py-[3px] pl-4 text-[0.8125rem] leading-5 text-slate hover:text-cobalt">{t.title}</a></li>)}
                 </ul>
-                <Link href="/contact/" className="mt-6 inline-flex items-center gap-2 rounded-full bg-cta px-5 py-2.5 text-sm font-semibold text-white">Book a call <ArrowRight className="h-4 w-4" /></Link>
+                <Link href="/contact/" className="mt-4 inline-flex shrink-0 items-center gap-2 self-start rounded-full bg-cta px-5 py-2.5 text-sm font-semibold text-white">Book a call <ArrowRight className="h-4 w-4" /></Link>
               </div>
             </aside>
             <article className="min-w-0 max-w-4xl">
