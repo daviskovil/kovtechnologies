@@ -15,7 +15,6 @@ export const NAV: NavEntry[] = [
     })),
   },
   { label: "Claude Implementation for Enterprises", href: "/claude-implementation/" },
-  { label: "Case Studies", href: "/case-studies/" },
   { label: "Insights", href: "/blog/" },
   { label: "About", href: "/about/" },
   { label: "Contact", href: "/contact/" },
