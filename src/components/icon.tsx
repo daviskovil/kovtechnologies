@@ -5,7 +5,7 @@ import {
   ListChecks, Lock, Mail, Map, MapPin, MessageSquare, Microscope, Minimize2, Monitor, Network, Package, Plug, Printer,
   Radar, Receipt, Recycle, RefreshCw, RotateCcw, Router, Ruler, Scale, Scan, Scissors, Search, Server, Settings, Shield,
   ShieldCheck, ShoppingCart, Siren, SlidersHorizontal, Tag, Target, Ticket, Timer, Truck, Undo2, UserCheck, UserPlus,
-  Users, Wallet, Webhook, Wifi, Workflow, Wrench, Zap, BookOpen, type LucideIcon,
+  Users, Wallet, Webhook, Wifi, Workflow, Wrench, Zap, BookOpen, ScrollText, type LucideIcon,
 } from "lucide-react";
 
 const MAP: Record<string, LucideIcon> = {
@@ -22,7 +22,7 @@ const MAP: Record<string, LucideIcon> = {
   settings: Settings, shield: Shield, "shield-check": ShieldCheck, "shopping-cart": ShoppingCart, siren: Siren,
   sliders: SlidersHorizontal, tag: Tag, target: Target, ticket: Ticket, timer: Timer, truck: Truck, undo: Undo2,
   "user-check": UserCheck, "user-plus": UserPlus, users: Users, wallet: Wallet, webhook: Webhook, wifi: Wifi,
-  workflow: Workflow, wrench: Wrench, zap: Zap, book: BookOpen,
+  workflow: Workflow, wrench: Wrench, zap: Zap, book: BookOpen, scroll: ScrollText,
 };
 
 export function Icon({ name, className }: { name: string; className?: string }) {

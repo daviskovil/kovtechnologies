@@ -44,7 +44,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50 border-b border-ink/5 bg-white/90 backdrop-blur">
       <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-5 sm:px-8">
         <Logo />
-        <nav aria-label="Main" className="hidden items-center gap-1 xl:flex">
+        <nav aria-label="Main" className="hidden items-center gap-1 lg:flex">
           {NAV.map((entry) =>
             entry.mega ? (
               <div key={entry.label} className="static flex h-20 items-center" onMouseEnter={() => setActive(entry.label)} onMouseLeave={() => setActive(null)}
@@ -77,17 +77,17 @@ export function SiteHeader() {
             ),
           )}
         </nav>
-        <div className="hidden xl:block">
+        <div className="hidden lg:block">
           <Link href="/contact/" className="inline-flex items-center gap-2 rounded-full bg-indigo-grad px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-cobalt/20 transition hover:brightness-105">
             Talk to us <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <button className="xl:hidden" onClick={() => setOpen((v) => !v)} aria-label="Toggle menu" aria-expanded={open}>
+        <button className="lg:hidden" onClick={() => setOpen((v) => !v)} aria-label="Toggle menu" aria-expanded={open}>
           {open ? <X className="h-6 w-6 text-cobalt" /> : <Menu className="h-6 w-6 text-cobalt" />}
         </button>
       </div>
 
-      <div className={cn("border-t border-ink/5 bg-white xl:hidden", open ? "max-h-[80vh] overflow-y-auto" : "max-h-0 overflow-hidden")}>
+      <div className={cn("border-t border-ink/5 bg-white lg:hidden", open ? "max-h-[80vh] overflow-y-auto" : "max-h-0 overflow-hidden")}>
         <div className="flex flex-col gap-1 px-5 py-4">
           {NAV.map((entry) =>
             entry.mega ? (

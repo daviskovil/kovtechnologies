@@ -15,9 +15,10 @@ function Label({ children }: { children: React.ReactNode }) {
  * No backend yet: submitting opens the visitor's email app with the message
  * pre-filled, addressed to info@. Swap `onSubmit` for a server action later.
  */
-export function LeadForm({ variant }: { variant: "contact" | "partner" }) {
+export function LeadForm({ variant }: { variant: "contact" | "partner" | "incident" }) {
   const [sent, setSent] = useState(false);
   const partner = variant === "partner";
+  const incident = variant === "incident";
 
   function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -28,11 +29,11 @@ export function LeadForm({ variant }: { variant: "contact" | "partner" }) {
       partner ? `Firm: ${f.get("company")}` : `Company: ${f.get("company")}`,
       `Email: ${f.get("email")}`,
       !partner ? `Phone: ${f.get("phone") || "-"}` : "",
-      partner ? `Type of need: ${f.get("need")}` : `Services needed: ${buckets || "-"}`,
+      incident ? `Status: ${f.get("status")}` : partner ? `Type of need: ${f.get("need")}` : `Services needed: ${buckets || "-"}`,
       "",
       `${f.get("message") || ""}`,
     ].filter((l) => l !== "");
-    const subject = partner ? "Incident response partnership enquiry" : "Website enquiry";
+    const subject = incident ? `Security incident: ${f.get("status")}` : partner ? "Incident response partnership enquiry" : "Website enquiry";
     window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join("\n"))}`;
     setSent(true);
   }
@@ -60,7 +61,14 @@ export function LeadForm({ variant }: { variant: "contact" | "partner" }) {
         <div><Label>Email *</Label><input className={input} name="email" type="email" required /></div>
         {!partner && <div><Label>Phone</Label><input className={input} name="phone" type="tel" /></div>}
       </div>
-      {partner ? (
+      {incident ? (
+        <div>
+          <Label>What is happening?</Label>
+          <select className={input} name="status" defaultValue="Active now">
+            <option>Active now</option><option>Suspected</option><option>Already contained, need investigation</option><option>Preparing in advance</option>
+          </select>
+        </div>
+      ) : partner ? (
         <div>
           <Label>Type of need</Label>
           <select className={input} name="need" defaultValue="Overflow">
@@ -81,7 +89,7 @@ export function LeadForm({ variant }: { variant: "contact" | "partner" }) {
       )}
       <div><Label>Message</Label><textarea className={input} name="message" rows={4} /></div>
       <button type="submit" className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-cta px-6 py-3.5 text-sm font-semibold uppercase tracking-wide text-white shadow-lg shadow-flame/25 transition hover:brightness-105">
-        {partner ? "Request a call" : "Send message"} <ArrowRight className="h-4 w-4" />
+        {incident ? "Report incident" : partner ? "Request a call" : "Send message"} <ArrowRight className="h-4 w-4" />
       </button>
     </form>
   );
