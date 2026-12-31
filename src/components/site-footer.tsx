@@ -14,7 +14,7 @@ const COLS = [
     ["All Services", "/services/"],
   ] },
   { heading: "Company & Proof", links: [
-    ["Case Studies", "/case-studies/"], ["About", "/about/"], ["Insights", "/insights/"], ["FAQs", "/faqs/"], ["Book a Call", BOOKING_URL],
+    ["Case Studies", "/case-studies/"], ["About", "/about/"], ["Insights", "/insights/"], ["FAQs", "/faqs/"], ["Book a Call", BOOKING_URL], ["Contact", "/contact/#note"],
   ] },
 ];
 
