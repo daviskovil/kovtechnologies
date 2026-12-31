@@ -21,5 +21,6 @@ export async function POST(req: Request) {
     headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
     body: JSON.stringify({ from: process.env.RESEND_FROM ?? "KOV Website <onboarding@resend.dev>", to: LEAD_EMAIL, reply_to: replyTo, subject, text }),
   });
+  if (!res.ok) console.error("Resend rejected the enquiry", res.status, (await res.text()).slice(0, 500));
   return NextResponse.json({ ok: res.ok }, { status: res.ok ? 200 : 502 });
 }
