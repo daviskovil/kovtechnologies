@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 
-export type CaseCard = { category: string; real: boolean; title: string; text: string; flow: string[] };
+export type CaseCard = { category: string; real: boolean; title: string; text: string; details: [string, string][]; flow: string[] };
 const FILTERS = ["All", "SAP & Enterprise", "Engineering & Cloud", "AI & Automation", "Security & Ops"];
 
 export function CaseGrid({ cases }: { cases: CaseCard[] }) {
@@ -23,6 +23,7 @@ export function CaseGrid({ cases }: { cases: CaseCard[] }) {
             </div>
             <h2 className="mt-4 text-xl font-bold text-ink">{c.title}</h2>
             <p className="mt-2 text-sm text-slate">{c.text}</p>
+            <dl className="mt-4 space-y-3">{c.details.map(([k, v]) => <div key={k}><dt className="text-xs font-bold uppercase tracking-wider text-flame">{k}</dt><dd className="mt-1 text-sm text-slate">{v}</dd></div>)}</dl>
             <ol className="mt-5 flex flex-wrap items-center gap-2">
               {c.flow.map((s, i) => <li key={s} className="flex items-center gap-2"><span className="rounded-lg border border-cobalt/20 px-3 py-1.5 text-xs font-semibold text-cobalt">{s}</span>{i < c.flow.length - 1 && <span aria-hidden="true" className="text-flame">→</span>}</li>)}
             </ol>

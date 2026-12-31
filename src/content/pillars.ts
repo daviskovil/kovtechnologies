@@ -1,11 +1,11 @@
 import type { CardData } from "@/components/visuals";
 
 export const PILLARS: CardData[] = [
-  { icon: "brain", title: "Claude & AI", text: "Custom enterprise AI agents and workflow automation.", tags: ["Readiness Audit", "RAG & Agents", "AI Governance"], href: "/claude-ai/" },
-  { icon: "workflow", title: "AI Back Office: KOV Desk", text: "AI-assisted managed finance and operations retainers.", tags: ["Order-to-Cash", "Procure-to-Pay", "Reconciliation"], href: "/ai-back-office/" },
-  { icon: "users", title: "Engineering Pods", text: "Dedicated teams governed to the SLAs you agree with us.", tags: ["Full-Stack", "Cloud & Data", "SAP S/4HANA", "India GCC"], href: "/engineering-pods/product-engineering/" },
-  { icon: "shield-check", title: "Security & IR", text: "Managed monitoring and hands-on breach response.", tags: ["24/7 MDR", "Forensics", "MSP Partner Bench"], href: "/security-ir/" },
-  { icon: "target", title: "Fractional Leadership", text: "Executive delivery turnaround without a full-time hire.", tags: ["Fractional VP", "Vendor Rescue", "SLA Reset"], href: "/fractional-leadership/" },
+  { icon: "brain", title: "Claude & AI", text: "Custom AI agents and workflow automation built on Claude. We pick use cases worth doing, test them on your real examples and put controls around them before rollout.", tags: ["Readiness Audit", "RAG & Agents", "AI Governance"], href: "/claude-ai/" },
+  { icon: "workflow", title: "AI Back Office: KOV Desk", text: "A monthly managed service for order, invoice and reconciliation work. AI handles the routine entry and matching; our specialists handle exceptions and you keep approval.", tags: ["Order-to-Cash", "Procure-to-Pay", "Reconciliation"], href: "/ai-back-office/" },
+  { icon: "users", title: "Engineering Pods", text: "A stable team that learns your systems, works in your tools and is governed to agreed service levels, from product engineering to SAP and India centre setup.", tags: ["Full-Stack", "Cloud & Data", "SAP S/4HANA", "India GCC"], href: "/engineering-pods/product-engineering/" },
+  { icon: "shield-check", title: "Security & IR", text: "Monitoring that watches for trouble and responders who act when it arrives: contain, investigate, recover and close the way in. Also available white-label to MSPs.", tags: ["24/7 MDR", "Forensics", "MSP Partner Bench"], href: "/security-ir/" },
+  { icon: "target", title: "Fractional Leadership", text: "An experienced delivery leader, part-time, to diagnose a stalled programme, reset ownership with vendors and hand back a team that can run it.", tags: ["Fractional VP", "Vendor Rescue", "SLA Reset"], href: "/fractional-leadership/" },
 ];
 
 export const HOME_FAQS: [string, string][] = [

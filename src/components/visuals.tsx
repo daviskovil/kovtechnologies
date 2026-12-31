@@ -36,6 +36,21 @@ export function Section({ title, sub, tone, id, children }: { title: string; sub
   );
 }
 
+/** Short explanatory prose: heading on the left, paragraphs on the right. */
+export function Explain({ title, paras, tone }: { title: string; paras: string[]; tone?: "mist" }) {
+  return (
+    <section className={cn("py-16", tone === "mist" && "bg-mist")}>
+      <Container className="grid gap-8 lg:grid-cols-[0.8fr_1.2fr]">
+        <div>
+          <h2 className="text-3xl font-extrabold leading-tight text-ink">{title}</h2>
+          <span className="mt-3 block h-1 w-12 rounded-full bg-flame" />
+        </div>
+        <div className="space-y-4 text-base leading-relaxed text-slate">{paras.map((p) => <p key={p}>{p}</p>)}</div>
+      </Container>
+    </section>
+  );
+}
+
 export type Node = { icon: string; title: string; text?: string; accent?: boolean };
 
 /** Connected flowchart: horizontal on desktop, stacked on phones. */

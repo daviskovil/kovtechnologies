@@ -2,7 +2,7 @@ import { Check, X } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
 import { LeadForm } from "@/components/lead-form";
 import { Container } from "@/components/ui/container";
-import { Banner, Cards, Faqs, Flow, PageHero, Section, meta, serviceLd } from "@/components/visuals";
+import { Banner, Cards, Explain, Faqs, Flow, PageHero, Section, meta, serviceLd } from "@/components/visuals";
 import { FAQ_GROUPS } from "@/content/pillars";
 
 const title = "Security & Incident Response";
@@ -15,6 +15,12 @@ export default function Page() {
       <JsonLd data={serviceLd(title, description, "/security-ir/")} />
       <PageHero eyebrow="Security & IR" title="Stop the attack. Know how it happened." sub="Monitoring before an incident, hands-on response during one."
         tags={["24/7 MDR", "Forensics", "Recovery", "MSP Partner Bench"]} secondary={{ label: "We may be compromised", href: "#report" }} />
+
+      <Explain title="Prepared before, hands-on during" paras={[
+        "Most damage from an attack comes from the time between the first sign and the first useful action. Alerts sit unread, nobody is sure who can take a system offline and evidence is wiped in the rush to restore.",
+        "We help on both sides of that moment. Before it, we monitor, test your defences and agree who decides what. During it, we confirm what is happening, contain it with your approval, work out how the attacker got in and what they reached, and rebuild so the same route is closed.",
+        "Afterwards you get a written account in plain language: the timeline, the affected systems and data, what was done and what to fix next. It supports your board, insurer and any notification your legal advisers decide is needed.",
+      ]} />
 
       <Section title="Direct enterprise security" sub="Escalation path when an alert fires.">
         <Flow nodes={[
@@ -37,14 +43,14 @@ export default function Page() {
 
       <Section tone="mist" title="Before and after">
         <Cards cols={4} cards={[
-          { icon: "radar", title: "Managed monitoring", text: "Detection and response.", href: "/services/security/managed-soc/" },
-          { icon: "bug", title: "Penetration testing", text: "Find the way in first.", href: "/services/security/penetration-testing/" },
-          { icon: "clipboard-check", title: "Compliance readiness", text: "ISO 27001, SOC 2, DPDP, GDPR.", href: "/services/security/compliance/" },
-          { icon: "rotate", title: "Breach recovery", text: "Rebuild securely.", href: "/services/security/breach-recovery/" },
+          { icon: "radar", title: "Managed monitoring", text: "Watching logs, endpoints and accounts, sorting real alerts from noise and acting on them.", href: "/services/security/managed-soc/" },
+          { icon: "bug", title: "Penetration testing", text: "Authorised testing of applications and networks, with fixes ranked by real risk.", href: "/services/security/penetration-testing/" },
+          { icon: "clipboard-check", title: "Compliance readiness", text: "Gap review, policies and evidence to prepare for ISO 27001, SOC 2, DPDP or GDPR.", href: "/services/security/compliance/" },
+          { icon: "rotate", title: "Breach recovery", text: "Clean rebuild, credential reset, restored data and hardening after an incident.", href: "/services/security/breach-recovery/" },
         ]} />
       </Section>
 
-      <Section id="msp" tone="dark" title="MSP Partner Programme" sub="Overflow incident response under your brand. Your client stays yours.">
+      <Section id="msp" tone="dark" title="MSP Partner Programme" sub="For MSPs and security firms whose team is already full when a client is hit. We work behind you, under NDA and in your report format, and do not approach your client.">
         <Flow dark nodes={[
           { icon: "siren", title: "You call us", text: "Capacity needed" },
           { icon: "file-text", title: "Scope under NDA", text: "Terms agreed first" },

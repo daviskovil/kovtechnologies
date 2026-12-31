@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { Icon } from "@/components/icon";
-import { Banner, Cards, Eyebrow, Faqs, Flow, Section, Stepper, btn, btnAlt } from "@/components/visuals";
+import { Banner, Cards, Explain, Eyebrow, Faqs, Flow, Section, Stepper, btn, btnAlt } from "@/components/visuals";
 import { FollowTheSun, OperatingModel } from "@/components/schematics";
 import { BOOKING_URL, SAP_CASE } from "@/content/site";
 import { HOME_FAQS, PILLARS } from "@/content/pillars";
@@ -52,9 +52,15 @@ export default function HomePage() {
         </Container>
       </section>
 
+      <Explain title="One partner for the work behind your roadmap" paras={[
+        "Most leaders do not have a strategy problem. They have a capacity problem: an AI pilot that never reaches production, a finance team buried in manual entry, open engineering roles, and security alerts nobody has time to chase. Each usually ends up with a different supplier and a different contract.",
+        "KOV brings those together. We design and run Claude AI workflows, operate parts of your back office, staff dedicated engineering pods and cover security monitoring and incident response. A named lead agrees the priorities with you, reports against measures you have signed off and raises risks early.",
+        "You can start small. A readiness audit, one workflow or a two-person pod is enough to see how we work before you commit to more.",
+      ]} />
+
       <Section title="Five ways we move your roadmap" sub="Pick one, or combine them under a single lead."><Cards cards={PILLARS} /></Section>
 
-      <Section tone="mist" title="How KOV Desk and AI workflows cut manual work" sub="Automate the routine. Send the exceptions to people.">
+      <Section tone="mist" title="How KOV Desk and AI workflows cut manual work" sub="Invoices, orders and requests arrive in many shapes. AI reads and sorts the routine ones; anything unclear, unusual or high in value goes to a specialist, with the reason shown. Your team approves what matters and stops retyping the rest.">
         <Flow nodes={[
           { icon: "mail", title: "Your ERP, inbox or tickets", text: "Invoices, orders, requests" },
           { icon: "brain", title: "Claude AI triage", text: "Extracts, matches, routes", accent: true },
@@ -63,7 +69,7 @@ export default function HomePage() {
         ]} />
       </Section>
 
-      <Section title="24-hour continuous progress" sub="You review and decide. We build, reconcile and monitor."><FollowTheSun /></Section>
+      <Section title="24-hour continuous progress" sub="You review and decide while our team builds, reconciles and monitors. Work is handed over in writing, so you start your day knowing what moved, what is blocked and what needs your approval."><FollowTheSun /></Section>
 
       <Section tone="mist" title="Who we help">
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
