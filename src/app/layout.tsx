@@ -1,38 +1,28 @@
 import type { Metadata } from "next";
-import { Sora, Manrope } from "next/font/google";
+import { Plus_Jakarta_Sans, Inter } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { JsonLd } from "@/components/json-ld";
 
-const sora = Sora({
-  subsets: ["latin"],
-  variable: "--font-sora",
-  display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  variable: "--font-manrope",
-  display: "swap",
-});
+const display = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-jakarta", display: "swap" });
+const body = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://kovtechnologies.com"),
   title: {
-    default: "KOV Technologies | Everything IT. One accountable partner.",
+    default: "KOV Technologies | Claude AI, Engineering Pods & Security",
     template: "%s | KOV Technologies",
   },
   description:
-    "Everything IT. One accountable partner. Hardware, software, security and the people to run it, for clients worldwide.",
+    "Claude AI workflows, AI back office, dedicated engineering pods and security for US and UK leaders, delivered from India.",
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${sora.variable} ${manrope.variable}`}>
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body className="min-h-screen bg-paper text-ink antialiased">
         <JsonLd data={{
           "@context": "https://schema.org", "@type": "Organization", name: "KOV Technologies", legalName: "KOV Enterprises LLP",

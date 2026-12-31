@@ -1,113 +1,54 @@
-"use client";
-
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
-import { MapPin, Mail, Linkedin } from "lucide-react";
-import { Container } from "@/components/ui/container";
-import { BUCKETS } from "@/content/site";
+import { ADDRESS_LINES, BOOKING_URL, EMAIL } from "@/content/site";
 
 const COLS = [
-  {
-    heading: "Services",
-    links: BUCKETS.map((b) => ({ label: b.title, href: `/services/${b.slug}/` })),
-  },
-  {
-    heading: "Company",
-    links: [
-      { label: "About", href: "/about/" },
-      { label: "Case Studies", href: "/case-studies/" },
-      { label: "Insights", href: "/blog/" },
-      { label: "Claude Implementation", href: "/claude-implementation/" },
-      { label: "Incident Response", href: "/incident-response/" },
-      { label: "Partners", href: "/partners/incident-response/" },
-      { label: "Contact", href: "/contact/" },
-    ],
-  },
-  {
-    heading: "Links",
-    links: [
-      { label: "FAQs", href: "/faq/" },
-      { label: "Privacy Policy", href: "/privacy-policy/" },
-      { label: "Terms & Conditions", href: "/terms/" },
-    ],
-  },
+  { heading: "Core Pillars", links: [
+    ["Claude & AI", "/claude-ai/"], ["AI Back Office (KOV Desk)", "/ai-back-office/"],
+    ["Engineering Pods", "/engineering-pods/product-engineering/"], ["Security & IR", "/security-ir/"],
+    ["Fractional Leadership", "/fractional-leadership/"],
+  ] },
+  { heading: "Enterprise & GCC Add-Ons", links: [
+    ["Hardware & Leasing", "/services/hardware-software/"], ["IT Infrastructure & Networking", "/services/infrastructure/"],
+    ["Managed Service Desk", "/services/managed-services/service-desk/"], ["IT Talent & Staffing", "/services/people/"],
+    ["All Services", "/services/"],
+  ] },
+  { heading: "Company & Proof", links: [
+    ["Case Studies", "/case-studies/"], ["About", "/about/"], ["Insights", "/insights/"], ["FAQs", "/faqs/"], ["Book a Call", BOOKING_URL],
+  ] },
 ];
 
 export function SiteFooter() {
-  const pathname = usePathname();
-  if (pathname.startsWith("/partners/incident-response")) {
-    return (
-      <footer className="border-t border-ink/5 bg-mist py-8 text-center text-sm text-slate">
-        <p>© {new Date().getFullYear()} KOV Technologies, a brand of KOV Enterprises LLP. <Link href="/privacy-policy/" className="underline">Privacy</Link></p>
-      </footer>
-    );
-  }
   return (
-    <footer className="border-t border-ink/5 bg-mist">
-      <Container className="py-16">
-        <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1.3fr]">
+    <footer className="bg-[#0a0d2b] text-cobalt-100">
+      <div className="mx-auto w-full max-w-7xl px-5 pb-8 pt-16 sm:px-8">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.5fr_1fr_1.1fr_1fr]">
           <div>
-            <div className="flex items-center gap-3">
-              <Image src="/logo-mark.png" alt="KOV Technologies" width={40} height={40} />
+            <div className="flex items-center gap-2.5">
+              <span className="rounded-lg bg-white p-1"><Image src="/logo-mark.png" alt="KOV Technologies" width={34} height={34} /></span>
               <span className="leading-none">
-                <span className="block font-display text-lg font-extrabold text-cobalt">KOV</span>
-                <span className="block text-[0.55rem] font-bold uppercase tracking-[0.25em] text-flame">
-                  Technologies
-                </span>
+                <span className="block font-display text-lg font-extrabold text-white">KOV</span>
+                <span className="block text-[0.55rem] font-bold uppercase tracking-[0.22em] text-flame">Technologies</span>
               </span>
             </div>
-            <p className="mt-5 max-w-xs text-sm leading-relaxed text-slate">
-              Everything IT. One accountable partner. Hardware, software, security and the people to run it, for clients worldwide.
-            </p>
-            <a
-              href="https://www.linkedin.com/"
-              className="mt-6 inline-flex h-10 w-10 items-center justify-center rounded-full bg-white text-cobalt shadow-sm ring-1 ring-cobalt/10 transition hover:text-flame"
-              aria-label="LinkedIn"
-            >
-              <Linkedin className="h-5 w-5" />
-            </a>
+            <p className="mt-5 max-w-xs text-sm text-cobalt-100/80">Claude AI, engineering pods and security, delivered from India.</p>
+            <a href={`mailto:${EMAIL}`} className="mt-4 block text-sm font-semibold text-white hover:text-flame">{EMAIL}</a>
+            <address className="mt-3 text-sm not-italic leading-relaxed text-cobalt-100/65">{ADDRESS_LINES.join(", ")}</address>
           </div>
-
-          {COLS.map((col) => (
-            <div key={col.heading}>
-              <h4 className="text-xs font-bold uppercase tracking-[0.14em] text-cobalt">
-                {col.heading}
-              </h4>
-              <ul className="mt-5 space-y-3">
-                {col.links.map((l) => (
-                  <li key={l.href}>
-                    <Link href={l.href} className="text-sm text-slate transition hover:text-cobalt">
-                      {l.label}
-                    </Link>
-                  </li>
-                ))}
+          {COLS.map((c) => (
+            <div key={c.heading}>
+              <h2 className="text-xs font-bold uppercase tracking-[0.14em] text-flame">{c.heading}</h2>
+              <ul className="mt-4 space-y-2.5">
+                {c.links.map(([label, href]) => <li key={label}><Link href={href} className="text-sm text-cobalt-100/80 hover:text-white">{label}</Link></li>)}
               </ul>
             </div>
           ))}
-
-          <div>
-            <h4 className="text-xs font-bold uppercase tracking-[0.14em] text-cobalt">Get in touch</h4>
-            <ul className="mt-5 space-y-4 text-sm text-slate">
-              <li className="flex items-start gap-3">
-                <Mail className="mt-0.5 h-4 w-4 shrink-0 text-flame" />
-                <a href="mailto:info@kovtechnologies.com" className="hover:text-cobalt">
-                  info@kovtechnologies.com
-                </a>
-              </li>
-              <li className="flex items-start gap-3">
-                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-flame" />
-                <span>A 19, Deepmala Complex, Kokane Chowk,<br />Pimple Saudagar, Pune 411027, India</span>
-              </li>
-            </ul>
-          </div>
         </div>
-
-        <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-ink/10 pt-8 text-sm text-slate sm:flex-row">
+        <div className="mt-12 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-cobalt-100/60 sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} KOV Technologies, a brand of KOV Enterprises LLP. All rights reserved.</p>
-          <p>An India-based team serving clients worldwide.</p>
+          <p className="flex gap-5"><Link href="/privacy-policy/" className="hover:text-white">Privacy Policy</Link><Link href="/terms/" className="hover:text-white">Terms &amp; Conditions</Link></p>
         </div>
-      </Container>
+      </div>
     </footer>
   );
 }

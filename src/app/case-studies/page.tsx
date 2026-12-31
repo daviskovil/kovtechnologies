@@ -1,40 +1,22 @@
-import type { Metadata } from "next";
-import { Container } from "@/components/ui/container";
-import { CtaBand } from "@/components/cta-band";
+import { CaseGrid, type CaseCard } from "@/components/case-grid";
+import { Banner, PageHero, Section, meta } from "@/components/visuals";
 import { SAP_CASE } from "@/content/site";
 
-export const metadata: Metadata = {
-  title: "Case Studies",
-  description: "Real engagements: how KOV built and kept a dedicated SAP team for a large infrastructure company.",
-  alternates: { canonical: "/case-studies/" },
-};
+export const metadata = meta("Case Studies", "KOV client work and example engagements across SAP, engineering, AI and security.", "/case-studies/", "case-studies");
 
-export default function CaseStudiesPage() {
-  const c = SAP_CASE;
+const CASES: CaseCard[] = [
+  { category: "SAP & Enterprise", real: true, title: SAP_CASE.title, text: SAP_CASE.summary, flow: ["5–6 specialists", "ABAP & Fiori", "Built from the ground up", "5+ years"] },
+  { category: "Engineering & Cloud", real: false, title: "Moving a product platform to the cloud", text: "A pod migrates services in waves, with rollback at each step.", flow: ["Assess", "Automate", "Migrate", "Tune cost"] },
+  { category: "AI & Automation", real: false, title: "Invoice handling with Claude", text: "Invoices are read and matched; people review the exceptions.", flow: ["Capture", "Match", "Review", "Post"] },
+  { category: "Security & Ops", real: false, title: "Recovering from account takeover", text: "Contain access, trace what was reached, then close the way in.", flow: ["Contain", "Trace", "Reset", "Harden"] },
+];
+
+export default function Page() {
   return (
     <>
-      <section className="hero-gradient">
-        <Container className="py-20 lg:py-24">
-          <div className="max-w-3xl">
-            <span className="eyebrow mb-5"><span className="h-1.5 w-1.5 rounded-full bg-flame" /> Case studies</span>
-            <h1 className="text-4xl font-extrabold leading-tight text-cobalt sm:text-5xl">Work that lasts</h1>
-            <p className="mt-6 text-lg leading-relaxed text-slate">We keep client names private. Here is what we can share.</p>
-          </div>
-        </Container>
-      </section>
-      <section className="py-20">
-        <Container>
-          <article className="mx-auto max-w-3xl rounded-2xl border border-ink/8 bg-white p-8 shadow-sm">
-            <h2 className="text-2xl font-bold text-cobalt">{c.title}</h2>
-            <dl className="mt-6 space-y-5">
-              {([["Challenge", c.challenge], ["Approach", c.approach], ["Results", c.results]] as const).map(([k, v]) => (
-                <div key={k}><dt className="text-xs font-bold uppercase tracking-wider text-flame">{k}</dt><dd className="mt-1 leading-relaxed text-slate">{v}</dd></div>
-              ))}
-            </dl>
-          </article>
-        </Container>
-      </section>
-      <CtaBand title="Need a team like this?" subtitle="Tell us what you need and we will come back with options." cta="Talk to us" />
+      <PageHero eyebrow="Proof" title="Work that lasts." sub="Client names stay private. Real work and illustrations are clearly labelled." />
+      <Section title="Case studies"><CaseGrid cases={CASES} /></Section>
+      <Banner />
     </>
   );
 }

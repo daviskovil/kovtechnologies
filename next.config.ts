@@ -47,9 +47,15 @@ const redirects: R[] = [
     "sap-production-planning", "sap-treasury-and-risk-management", "sap-security-and-grc",
   ].map((s) => r(`/platform-services/${s}`, "/services/cloud-apps-ai/enterprise-apps/#sap")),
   // Other
+  r("/blog", "/insights/"),
+  r("/faq", "/faqs/"),
+  r("/claude-implementation", "/claude-ai/"),
+  r("/incident-response", "/security-ir/"),
+  r("/partners/incident-response", "/security-ir/#msp"),
+  r("/engineering-pods", "/engineering-pods/product-engineering/"),
   r("/testimonials", "/case-studies/"),
-  r("/category/blog", "/blog/"),
-  r("/category/technology", "/blog/"),
+  r("/category/blog", "/insights/"),
+  r("/category/technology", "/insights/"),
 ];
 
 const nextConfig: NextConfig = {

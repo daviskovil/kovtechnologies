@@ -3,15 +3,15 @@ import { notFound } from "next/navigation";
 import { LongformPage } from "@/components/longform-page";
 import { getLongform } from "@/lib/longform";
 
-const path = "/claude-implementation/";
-const title = "Claude Implementation for Enterprises";
+const path = "/claude-ai/guide/";
+const title = "Claude Implementation Guide for Enterprises";
 const description =
   "Plan, build and roll out Claude in your organisation: deployment options, integration, data security, evaluation, cost control and adoption.";
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: path },
-  openGraph: { title, description, url: path, images: [{ url: "/og/claude-implementation.png", width: 1200, height: 630 }] },
-  twitter: { card: "summary_large_image", title, description, images: ["/og/claude-implementation.png"] },
+  openGraph: { title, description, url: path, images: [{ url: "/og/claude-ai.png", width: 1200, height: 630 }] },
+  twitter: { card: "summary_large_image", title, description, images: ["/og/claude-ai.png"] },
 };
 
 export default function ClaudePage() {
@@ -20,7 +20,7 @@ export default function ClaudePage() {
   return (
     <LongformPage
       path={path}
-      crumbs={[{ label: "Home", href: "/" }, { label: title }]}
+      crumbs={[{ label: "Home", href: "/" }, { label: "Claude & AI", href: "/claude-ai/" }, { label: "Guide" }]}
       eyebrow="Enterprise AI"
       headline={title}
       subline="From first use case to company-wide rollout: connected to your systems, tested before it is trusted, and governed from day one."

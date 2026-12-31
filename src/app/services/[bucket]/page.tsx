@@ -122,7 +122,7 @@ export default async function BucketPage({ params }: { params: Promise<{ bucket:
           <Container>
             <p className="mx-auto max-w-3xl text-center text-slate">
               Are you a security firm that needs extra incident response capacity?{" "}
-              <Link href="/partners/incident-response/" className="font-semibold text-flame">See our partner programme.</Link>
+              <Link href="/security-ir/#msp" className="font-semibold text-flame">See our partner programme.</Link>
             </p>
           </Container>
         </section>

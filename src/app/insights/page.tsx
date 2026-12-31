@@ -10,7 +10,7 @@ import visuals from "@/content/blog-visuals.json";
 export const metadata: Metadata = {
   title: "Insights",
   description: "Practical guides on SAP, cloud, data, AI, security and IT staffing from the KOV Technologies team.",
-  alternates: { canonical: "/blog/" },
+  alternates: { canonical: "/insights/" },
 };
 
 const topics = visuals as Record<string, { topic: string }>;

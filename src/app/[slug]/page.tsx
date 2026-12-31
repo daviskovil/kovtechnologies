@@ -49,7 +49,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <nav className="mb-6 text-sm text-slate">
             <Link href="/" className="hover:text-cobalt">Home</Link>
             <span className="mx-2 text-ink/30">/</span>
-            <Link href="/blog/" className="hover:text-cobalt">Blog</Link>
+            <Link href="/insights/" className="hover:text-cobalt">Blog</Link>
             <span className="mx-2 text-ink/30">/</span>
             <span className="text-cobalt">{categoryFor(post).title}</span>
           </nav>
@@ -95,7 +95,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
               </Link>
             </div>
 
-            <Link href="/blog/" className="mt-10 inline-flex items-center gap-2 text-sm font-semibold text-cobalt hover:text-flame">
+            <Link href="/insights/" className="mt-10 inline-flex items-center gap-2 text-sm font-semibold text-cobalt hover:text-flame">
               <ArrowLeft className="h-4 w-4" /> Back to all posts
             </Link>
           </div>

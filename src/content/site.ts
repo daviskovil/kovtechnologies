@@ -7,6 +7,10 @@ import cloudAppsAi from "./buckets/cloud-apps-ai.json";
 
 export const SITE_URL = "https://kovtechnologies.com";
 export const EMAIL = "info@kovtechnologies.com";
+/** Where website enquiries are delivered. */
+export const LEAD_EMAIL = "davis@kovtechnologies.com";
+/** Swap for the Calendly link when it is available. */
+export const BOOKING_URL = "/contact/";
 export const ADDRESS_LINES = ["A 19, Deepmala Complex, Kokane Chowk", "Pimple Saudagar, Pune 411027", "India"];
 
 export type Faq = { q: string; a: string };
@@ -34,7 +38,7 @@ export const getPage = (bucket: string, page: string) => getBucket(bucket)?.page
 /** Resolve an internal service href to a display title. */
 export function titleForHref(href: string): string {
   const parts = href.split("/").filter(Boolean);
-  if (parts[0] === "partners") return "Incident Response for Security Firms";
+  if (parts[0] === "partners") return "MSP Partner Programme";
   const b = getBucket(parts[1]);
   if (!b) return href;
   if (!parts[2]) return b.title;

@@ -31,6 +31,17 @@ for f in sorted((ROOT / "src" / "content" / "buckets").glob("*.json")):
         SERVICES.append((f'{b["slug"]}_{pg["slug"]}', b["title"].upper(), pg["title"], pg["line"]))
 SERVICES.append(("claude-implementation", "ENTERPRISE AI", "Claude Implementation for Enterprises", "From first use case to company-wide rollout"))
 SERVICES.append(("incident-response", "CYBERSECURITY", "Cyber Incident Response", "Contain, investigate, recover and close the way in"))
+for row in [("claude-ai","CLAUDE & AI","Claude AI for Enterprises","Agents and workflows, tested and governed"),
+            ("ai-back-office","KOV DESK","AI Back Office","Order-to-Cash, Procure-to-Pay, reconciliation"),
+            ("pod-product-engineering","ENGINEERING PODS","Product & Full-Stack","Dedicated pods with one accountable lead"),
+            ("pod-cloud-data","ENGINEERING PODS","Cloud, DevOps & Data","Platforms, pipelines and analytics"),
+            ("pod-sap-enterprise","ENGINEERING PODS","SAP & Enterprise Apps","ABAP, Fiori, S/4HANA and more"),
+            ("pod-gcc-setup","ENGINEERING PODS","India GCC Setup","Build, operate, transfer"),
+            ("security-ir","SECURITY & IR","Security & Incident Response","Monitoring, forensics and recovery"),
+            ("fractional-leadership","LEADERSHIP","Fractional Delivery Leadership","30-60-90 day turnaround"),
+            ("case-studies","PROOF","Case Studies","Work that lasts"),("faqs","FAQS","Straight Answers","Engagement, security, pods and partners"),
+            ("contact","CONTACT","Book a Call","15 minutes to map your next move")]:
+    SERVICES.append(row)
 SERVICES.append(("partners-incident-response", "FOR SECURITY FIRMS", "Overflow Incident Response", "Forensics and recovery, under your brand"))
 
 

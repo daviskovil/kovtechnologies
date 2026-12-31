@@ -65,7 +65,7 @@
         { "icon": "file-text", "title": "A clear report", "text": "What happened, what was affected and what to do next." }
       ],
       "scope": { "title": "Typical incidents", "tags": ["Account compromise", "Business email compromise", "Malware", "Data theft", "Insider activity", "Ransomware"] },
-      "related": ["/services/security/breach-recovery", "/services/security/managed-soc", "/partners/incident-response"],
+      "related": ["/services/security/breach-recovery", "/services/security/managed-soc", "/security-ir"],
       "faqs": [
         { "q": "Can you start straight away?", "a": "Contact us as soon as you suspect an incident. We will tell you what we can do and how soon." },
         { "q": "Do you keep our information confidential?", "a": "Yes. Work is done under NDA." },

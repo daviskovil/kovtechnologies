@@ -41,8 +41,8 @@
   --color-foreground: var(--color-ink);
 
   /* Fonts (injected by next/font in layout.tsx) */
-  --font-display: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 
   --radius: 1rem;
 }

@@ -25,7 +25,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
     <>
       <section className="hero-gradient">
         <Container className="py-20">
-          <nav className="mb-6 text-sm text-slate"><Link href="/blog/" className="hover:text-cobalt">Insights</Link><span className="mx-2 text-ink/30">/</span><span className="text-cobalt">{c.title}</span></nav>
+          <nav className="mb-6 text-sm text-slate"><Link href="/insights/" className="hover:text-cobalt">Insights</Link><span className="mx-2 text-ink/30">/</span><span className="text-cobalt">{c.title}</span></nav>
           <h1 className="text-4xl font-extrabold text-cobalt sm:text-5xl">{c.title}</h1>
         </Container>
       </section>
