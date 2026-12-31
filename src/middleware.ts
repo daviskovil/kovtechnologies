@@ -12,6 +12,7 @@ const SPAM_PATTERNS: RegExp[] = [
   /^\/wp-/i, // /wp-admin, /wp-content, /wp-includes, /wp-json, /wp-login...
   /^\/wordpress\b/i,
   /^\/xmlrpc\b/i,
+  /^\/onlines(\/|$)/i, // hack-injected folder, the bulk of the URLs Google still holds
   /^\/(cgi-bin|vendor|\.env)\b/i, // common exploit-scan paths
 ];
 
