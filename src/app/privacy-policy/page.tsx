@@ -64,7 +64,7 @@ const SECTIONS: LegalSection[] = [
       "We do not sell your personal information. We may share information in the following circumstances:",
       {
         list: [
-          "With service providers who support our operations — such as hosting, email delivery, analytics, and customer relationship management providers — under obligations to protect your information and use it only for the purposes we specify",
+          "With service providers who support our operations — such as hosting, email delivery, meeting scheduling (Calendly), analytics, and customer relationship management providers — under obligations to protect your information and use it only for the purposes we specify",
           "With trusted vendor and delivery partners, where necessary to fulfill a specific engagement (for example, coordinating a hardware order or a platform implementation)",
           "To comply with a legal obligation, enforce our rights, or respond to a valid legal process",
           "In connection with a merger, acquisition, financing, or sale of assets, subject to standard confidentiality protections",

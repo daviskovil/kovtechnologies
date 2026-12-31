@@ -143,7 +143,7 @@ export function Banner() {
       <Container className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
         <div className="max-w-2xl">
           <h2 className="text-3xl font-extrabold text-white">Let&apos;s talk about your next delivery or AI mandate.</h2>
-          <p className="mt-3 text-cobalt-100">A 15-minute conversation with our leadership team to map where Claude AI, dedicated pods or fractional governance can make an immediate impact.</p>
+          <p className="mt-3 text-cobalt-100">A 30-minute conversation with our leadership team to map where Claude AI, dedicated pods or fractional governance can make an immediate impact.</p>
         </div>
         <div className="flex shrink-0 flex-col items-start gap-3">
           <Link href={BOOKING_URL} className={btn}>Book a Call <ArrowRight className="h-4 w-4" /></Link>
