@@ -133,7 +133,7 @@ const SECTIONS: LegalSection[] = [
     id: "contact",
     heading: "Contact us",
     body: [
-      "If you have questions about these Terms, please contact us at info@kovtechnologies.com, or use the postal address on our Contact page.",
+      "If you have questions about these Terms, please contact us at info@kovtechnologies.com.",
     ],
   },
 ];

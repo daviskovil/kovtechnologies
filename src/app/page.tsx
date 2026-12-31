@@ -27,7 +27,7 @@ export default function HomePage() {
       <section className="hero-gradient">
         <Container className="grid items-center gap-12 py-16 lg:grid-cols-[1fr_1.05fr] lg:py-20">
           <div>
-            <Eyebrow>Built for US &amp; UK leaders · Pune delivery engine</Eyebrow>
+            <Eyebrow>Built for US &amp; UK leaders · Remote delivery</Eyebrow>
             <h1 className="mt-5 text-4xl font-extrabold leading-[1.08] text-ink sm:text-5xl lg:text-[3.4rem]">
               Enterprise <span className="text-cobalt">Claude AI</span>, Engineering Pods &amp; <span className="underline decoration-flame decoration-4 underline-offset-8">Security</span>.
             </h1>
@@ -58,7 +58,7 @@ export default function HomePage() {
         <Flow nodes={[
           { icon: "mail", title: "Your ERP, inbox or tickets", text: "Invoices, orders, requests" },
           { icon: "brain", title: "Claude AI triage", text: "Extracts, matches, routes", accent: true },
-          { icon: "user-check", title: "Pune specialist review", text: "Exceptions and approvals" },
+          { icon: "user-check", title: "Specialist review", text: "Exceptions and approvals" },
           { icon: "check", title: "Clean books & handoff", text: "Ready for your US/UK day" },
         ]} />
       </Section>

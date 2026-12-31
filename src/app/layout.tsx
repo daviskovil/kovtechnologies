@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s | KOV Technologies",
   },
   description:
-    "Claude AI workflows, AI back office, dedicated engineering pods and security for US and UK leaders, delivered from India.",
+    "Claude AI workflows, AI back office, dedicated engineering pods and security for US and UK leaders, delivered remotely.",
 };
 
 export default function RootLayout({
@@ -27,7 +27,6 @@ export default function RootLayout({
         <JsonLd data={{
           "@context": "https://schema.org", "@type": "Organization", name: "KOV Technologies", legalName: "KOV Enterprises LLP",
           url: "https://kovtechnologies.com", logo: "https://kovtechnologies.com/logo-mark.png", email: "info@kovtechnologies.com",
-          address: { "@type": "PostalAddress", streetAddress: "A 19, Deepmala Complex, Kokane Chowk, Pimple Saudagar", addressLocality: "Pune", postalCode: "411027", addressCountry: "IN" },
         }} />
         <SiteHeader />
         <main>{children}</main>

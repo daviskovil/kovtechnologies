@@ -9,7 +9,7 @@ export const PILLARS: CardData[] = [
 ];
 
 export const HOME_FAQS: [string, string][] = [
-  ["How does timezone overlap work between US/UK teams and Pune?", "The UK working day overlaps the Indian afternoon and evening. For US teams we agree a fixed window, usually in the Indian evening, and hand over in writing so work continues while you sleep."],
+  ["How does timezone overlap work between US/UK teams and your remote team?", "Our team works remotely. Much of the UK working day overlaps ours, and for US teams we agree a fixed window and hand over in writing so work continues while you sleep."],
   ["Who owns the intellectual property and code created during engagements?", "Ownership is written into the agreement before work starts, and our intention is that you own the code and deliverables produced for you. Third-party and open-source components keep their own licences."],
   ["How quickly can we start a Claude AI audit or an Engineering Pod?", "It depends on access, approvals and the roles you need. We agree a start date after a short scoping call rather than promise one before we know."],
   ["How does KOV Desk protect sensitive financial data in Order-to-Cash workflows?", "We design for least-privilege access, work inside your systems where possible, keep people reviewing exceptions and agree data handling, retention and location in writing before any data is shared."],

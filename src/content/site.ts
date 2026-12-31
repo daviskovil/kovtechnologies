@@ -12,7 +12,6 @@ export const LEAD_EMAIL = "davis@kovtechnologies.com";
 /** Where "Book a Call" buttons go: the page that embeds the calendar. */
 export const BOOKING_URL = "/contact/";
 export const CALENDLY_URL = "https://calendly.com/davis-fea/kov_technologies";
-export const ADDRESS_LINES = ["A 19, Deepmala Complex, Kokane Chowk", "Pimple Saudagar, Pune 411027", "India"];
 
 export type Faq = { q: string; a: string };
 export type Block = { icon: string; title: string; text: string };

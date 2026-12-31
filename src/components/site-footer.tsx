@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ADDRESS_LINES, BOOKING_URL, EMAIL } from "@/content/site";
+import { BOOKING_URL, EMAIL } from "@/content/site";
 
 const COLS = [
   { heading: "Core Pillars", links: [
@@ -31,9 +31,8 @@ export function SiteFooter() {
                 <span className="block text-[0.55rem] font-bold uppercase tracking-[0.22em] text-flame">Technologies</span>
               </span>
             </div>
-            <p className="mt-5 max-w-xs text-sm text-cobalt-100/80">Claude AI, engineering pods and security, delivered from India.</p>
+            <p className="mt-5 max-w-xs text-sm text-cobalt-100/80">Claude AI, engineering pods and security, delivered remotely.</p>
             <a href={`mailto:${EMAIL}`} className="mt-4 block text-sm font-semibold text-white hover:text-flame">{EMAIL}</a>
-            <address className="mt-3 text-sm not-italic leading-relaxed text-cobalt-100/65">{ADDRESS_LINES.join(", ")}</address>
           </div>
           {COLS.map((c) => (
             <div key={c.heading}>

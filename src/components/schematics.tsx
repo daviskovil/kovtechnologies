@@ -23,12 +23,12 @@ export function OperatingModel() {
     </g>
   );
   return (
-    <svg viewBox="0 0 520 388" className="w-full" role="img" aria-label="Operating model in three layers: your US or UK executive alignment, KOV AI and security engine, and Pune execution pods">
+    <svg viewBox="0 0 520 388" className="w-full" role="img" aria-label="Operating model in three layers: your US or UK executive alignment, KOV AI and security engine, and remote delivery pods">
       {layer(8, C.white, "GOVERNANCE · YOUR US / UK LEADERSHIP", ["Executive alignment", "SLA & roadmap ownership"], C.cobalt, C.mist, C.ink, C.line)}
       {link(104)}
       {layer(146, C.cobalt, "AI & SECURITY ENGINE", ["Claude AI Agents", "KOV Desk Ops", "Security SOC"], C.white, C.white, C.cobalt, C.cobalt)}
       {link(242)}
-      {layer(284, C.white, "PUNE EXECUTION PODS", ["Product & Cloud", "SAP & Enterprise", "India GCC"], C.flame, "#fff3ed", C.ink, C.flame)}
+      {layer(284, C.white, "REMOTE DELIVERY PODS", ["Product & Cloud", "SAP & Enterprise", "India GCC"], C.flame, "#fff3ed", C.ink, C.flame)}
     </svg>
   );
 }
@@ -36,14 +36,14 @@ export function OperatingModel() {
 /** Approximate working days on a UTC clock. */
 export function FollowTheSun() {
   const rows = [
-    { label: "Pune", from: 4, to: 13, fill: C.flame, what: "Sprints · reconciliation · monitoring" },
+    { label: "KOV", from: 4, to: 13, fill: C.flame, what: "Sprints · reconciliation · monitoring" },
     { label: "UK", from: 9, to: 17, fill: C.cobalt, what: "Strategy · reviews · sign-off" },
     { label: "US East", from: 14, to: 22, fill: "#7b7ef8", what: "Reviews · priorities · sign-off" },
   ];
   const x = (h: number) => 90 + (h / 24) * 610;
   return (
     <div className="overflow-x-auto rounded-2xl border border-ink/10 bg-white p-4">
-      <svg viewBox="0 0 730 230" className="w-full min-w-[640px]" role="img" aria-label="Working hours on a 24 hour clock: Pune overlaps the UK in the Indian afternoon; US East starts in the Indian evening">
+      <svg viewBox="0 0 730 230" className="w-full min-w-[640px]" role="img" aria-label="Working hours on a 24 hour clock: the remote KOV team overlaps the UK working day; US East starts later">
         {[0, 4, 8, 12, 16, 20, 24].map((h) => (
           <g key={h}><line x1={x(h)} x2={x(h)} y1="18" y2="190" stroke={C.line} strokeDasharray="3 5" /><text x={x(h)} y="208" textAnchor="middle" fontSize="11" fill={C.slate}>{String(h % 24).padStart(2, "0")}:00</text></g>
         ))}
